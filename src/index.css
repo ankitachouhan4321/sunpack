@@ -240,7 +240,6 @@
 /* ========================================
    GLOBAL BUTTONS END
 ======================================== */
-
 /* ================= HEADER START ================= */
 
 .header {
@@ -248,8 +247,11 @@
   top: 0;
   z-index: 1030;
   width: 100%;
+
   background: var(--sp-primary);
   box-shadow: var(--sp-shadow-md);
+
+  font-family: var(--font-body);
 }
 
 /* ================= TOP BAR ================= */
@@ -257,9 +259,13 @@
 .header .topbar {
   background: var(--sp-secondary);
   color: var(--sp-white);
-  padding: 9px 0;
+
+  padding: 8px 0;
+
   font-size: 12px;
-  letter-spacing: 0.3px;
+  font-weight: 400;
+  letter-spacing: 0.4px;
+
   border-bottom: 1px solid var(--sp-border);
 }
 
@@ -277,91 +283,155 @@
 }
 
 .topbar-item i {
-  color: var(--sp-white);
-  font-size: 13px;
+  color: var(--sp-gold);
+  font-size: 12px;
 }
 
 .topbar-center {
   color: var(--sp-text);
+
   font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0.5px;
+  font-weight: 400;
+  letter-spacing: 0.6px;
+}
+
+.topbar-item:last-child {
+  color: var(--sp-gold);
 }
 
 /* ================= MAIN NAVBAR ================= */
 
 .header .navbar {
   position: relative;
+
   background: var(--sp-primary);
-  padding: 15px 0;
-  border-bottom: 1px solid var(--sp-border);
+
+  padding: 17px 0;
+
+  border-bottom: 2px solid var(--sp-gold);
 }
 
 .header .navbar-brand {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
+
   padding: 0;
-  margin-right: 25px;
+  margin-right: 35px;
+
   text-decoration: none;
 }
 
 /* ================= LOGO ================= */
 
 .header .navbar-logo {
-  width: 65px;
-  height: 65px;
+  display: block;
+
+  width: 70px;
+  height: 70px;
+
   object-fit: contain;
   flex-shrink: 0;
 }
 
 /* ================= BRAND CONTENT ================= */
 
-.brand-content {
+.header .brand-content {
   display: flex;
   flex-direction: column;
   justify-content: center;
+
   gap: 5px;
+
+  padding-left: 16px;
+
+  border-left: 1px solid var(--sp-border);
 }
 
-.brand-name {
+/* ================= COMPANY NAME ================= */
+
+.header .brand-name {
+  display: block;
+
   color: var(--sp-white);
-  font-size: 21px;
-  font-weight: 800;
-  line-height: 1.2;
-  letter-spacing: 0.6px;
+
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: 2.5px;
+
+  text-transform: uppercase;
 }
 
-.brand-tagline {
-  color: var(--sp-text);
-  font-size: 10px;
-  font-weight: 400;
-  letter-spacing: 0.5px;
+/* ================= INDUSTRIES TEXT ================= */
+
+.header .brand-tagline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  color: var(--sp-white);
+
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
   line-height: 1.4;
+  letter-spacing: 5px;
+
+  text-transform: uppercase;
+}
+
+/* Decorative lines */
+
+.header .brand-tagline::before,
+.header .brand-tagline::after {
+  content: "";
+
+  height: 1px;
+  flex: 1;
+
+  background: var(--sp-gold);
 }
 
 /* ================= NAVIGATION ================= */
 
 .header .navbar-nav {
-  gap: 5px;
+  gap: 8px;
 }
 
 .header .navbar .nav-link {
   position: relative;
-  color: var(--sp-text);
+
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: var(--sp-white);
+
+  font-family: var(--font-body);
   font-size: 14px;
   font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.2px;
+
   white-space: nowrap;
-  padding: 15px 16px;
-  border-radius: 4px;
+
+  padding: 16px 15px;
+
+  border-radius: 0;
+
   transition: var(--sp-transition);
 }
+
+/* ================= NAVIGATION HOVER ================= */
 
 .header .navbar .nav-link:hover,
 .header .navbar .nav-link.active,
 .header .navbar .nav-link.opened {
-  color: var(--sp-white);
-  background: var(--sp-card-2);
+  color: var(--sp-gold);
+  background: transparent;
 }
 
 /* ================= NAVIGATION UNDERLINE ================= */
@@ -371,23 +441,308 @@
   .header .navbar .nav-link::after {
     content: "";
     position: absolute;
-    left: 50%;
-    bottom: 5px;
+
+    left: 15px;
+    bottom: 7px;
+
     width: 0;
     height: 2px;
-    background: var(--sp-white);
-    border-radius: 5px;
-    transform: translateX(-50%);
+
+    background: var(--sp-gold);
+
+    border-radius: 2px;
+
     transition: width 0.3s ease;
   }
 
   .header .navbar .nav-link:hover::after,
   .header .navbar .nav-link.active::after,
   .header .navbar .nav-link.opened::after {
-    width: 25px;
+    width: 28px;
   }
 
 }
+
+/* ================= PRODUCTS TOGGLE ================= */
+
+.header .products-toggle {
+  background: transparent;
+  border: 0;
+
+  cursor: pointer;
+}
+
+.header .products-toggle i {
+  color: inherit;
+  font-size: 10px;
+
+  transition: transform 0.3s ease;
+}
+
+.header .products-toggle.opened i {
+  transform: rotate(180deg);
+}
+
+/* ================= CTA SPACING ================= */
+
+.header .header-action {
+  margin-left: 20px;
+}
+
+/* ================= MOBILE TOGGLE ================= */
+
+.header .navbar-toggler {
+  padding: 10px;
+
+  background: var(--sp-card-2);
+  color: var(--sp-white);
+
+  border-radius: 4px;
+}
+
+.header .menu-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 24px;
+  height: 24px;
+
+  color: var(--sp-white);
+  font-size: 22px;
+}
+
+/* ================= KEYBOARD ACCESSIBILITY ================= */
+
+.header a:focus-visible,
+.header button:focus-visible {
+  outline: 2px solid var(--sp-gold);
+  outline-offset: 4px;
+}
+
+/* ================= LAPTOP RESPONSIVE ================= */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+  .header .navbar {
+    padding: 14px 0;
+  }
+
+  .header .navbar-brand {
+    gap: 10px;
+    margin-right: 15px;
+  }
+
+  .header .navbar-logo {
+    width: 55px;
+    height: 55px;
+  }
+
+  .header .brand-content {
+    padding-left: 10px;
+  }
+
+  .header .brand-name {
+    font-size: 29px;
+    letter-spacing: 2px;
+  }
+
+  .header .brand-tagline {
+    font-size: 9px;
+    letter-spacing: 3.5px;
+  }
+
+  .header .navbar-nav {
+    gap: 3px;
+  }
+
+  .header .navbar .nav-link {
+    font-size: 13px;
+    padding: 14px 10px;
+  }
+
+  .header .header-action {
+    margin-left: 8px;
+  }
+
+}
+
+/* ================= TABLET RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+
+  .header .navbar {
+    padding: 13px 0;
+  }
+
+  .header .topbar-center {
+    display: none;
+  }
+
+  .header .navbar-logo {
+    width: 60px;
+    height: 60px;
+  }
+
+  .header .brand-name {
+    font-size: 32px;
+  }
+
+  .header .brand-tagline {
+    font-size: 10px;
+    letter-spacing: 4px;
+  }
+
+  .header .navbar-collapse {
+    padding: 15px 0 5px;
+    margin-top: 15px;
+
+    max-height: 70vh;
+    overflow-y: auto;
+
+    border-top: 1px solid var(--sp-border);
+  }
+
+  .header .navbar-nav {
+    gap: 0;
+  }
+
+  .header .navbar .nav-link {
+    padding: 14px 10px;
+
+    border-bottom: 1px solid var(--sp-border);
+  }
+
+  .header .navbar .nav-link:hover,
+  .header .navbar .nav-link.active {
+    color: var(--sp-gold);
+  }
+
+  .header .products-toggle {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .header .header-action {
+    margin: 15px 0 5px;
+  }
+
+  .header .header-btn {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 575px) {
+
+  .header .topbar {
+    padding: 7px 0;
+
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+
+  .header .topbar-item {
+    gap: 5px;
+  }
+
+  .header .topbar-item i {
+    font-size: 10px;
+  }
+
+  .header .navbar {
+    padding: 11px 0;
+  }
+
+  .header .navbar-brand {
+    gap: 10px;
+    margin-right: 5px;
+  }
+
+  .header .navbar-logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .header .brand-content {
+    padding-left: 10px;
+    gap: 4px;
+  }
+
+  .header .brand-name {
+    font-size: 27px;
+    letter-spacing: 1.5px;
+  }
+
+  .header .brand-tagline {
+    font-size: 8px;
+    letter-spacing: 3px;
+    gap: 5px;
+  }
+
+  .header .navbar .nav-link {
+    font-size: 13px;
+  }
+
+  .header .navbar-toggler {
+    padding: 7px;
+  }
+
+  .header .menu-icon {
+    font-size: 20px;
+  }
+
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 360px) {
+
+  .header .navbar-logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .header .brand-name {
+    font-size: 23px;
+    letter-spacing: 1px;
+  }
+
+  .header .brand-tagline {
+    font-size: 7px;
+    letter-spacing: 2.5px;
+  }
+
+  .header .brand-content {
+    padding-left: 8px;
+  }
+
+  .header .navbar-brand {
+    gap: 8px;
+  }
+
+  .header .topbar {
+    font-size: 9px;
+  }
+
+}
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .header *,
+  .header *::before,
+  .header *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+}
+
 
 /* ================= PRODUCTS TOGGLE ================= */
 
@@ -2054,9 +2409,7 @@
   height: 100%;
 
   object-fit: contain;
-
   padding: 15px;
-
   transition: transform 0.6s ease;
 }
 
@@ -2327,3 +2680,475 @@
 }
 
 /* ================= POPULAR PRODUCTS END ================= */
+
+/* ================= FOOTER START ================= */
+
+.footer {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+
+  background: var(--sp-bg-dark);
+  color: var(--sp-text);
+
+  font-family: var(--font-body);
+}
+
+/* ================= FOOTER CTA ================= */
+
+.footer-cta {
+  position: relative;
+  padding: 50px 0;
+
+  background: var(--sp-primary);
+  overflow: hidden;
+}
+
+/* ================= CTA DECORATIVE PATTERN ================= */
+
+.footer-cta::before,
+.footer-cta::after {
+  content: "";
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  border: 1px solid var(--sp-border);
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.footer-cta::before {
+  top: -260px;
+  right: -100px;
+}
+
+.footer-cta::after {
+  top: -210px;
+  right: -150px;
+}
+
+/* ================= CTA CONTENT ================= */
+
+.footer-cta-tag {
+  display: inline-block;
+  margin-bottom: 12px;
+
+  color: var(--sp-gold);
+
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.footer-cta-heading {
+  margin-bottom: 14px;
+
+  color: var(--sp-white);
+
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 3vw, 46px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.footer-cta p {
+  color: var(--sp-text);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ================= MAIN FOOTER ================= */
+
+.footer-main {
+  position: relative;
+  padding: 75px 0 65px;
+
+  background: var(--sp-bg-dark);
+}
+
+/* ================= FOOTER BRAND ================= */
+
+.footer-logo {
+  width: 65px;
+  height: 65px;
+
+  object-fit: contain;
+  flex-shrink: 0;
+
+  border-radius: 3px;
+}
+
+.footer-brand-name {
+  display: block;
+
+  color: var(--sp-white);
+
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0.5px;
+}
+
+.footer-brand-tagline {
+  display: block;
+  margin-top: 5px;
+
+  color: var(--sp-muted);
+
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+/* ================= ABOUT CONTENT ================= */
+
+.footer-about {
+  max-width: 380px;
+  margin-bottom: 0;
+
+  color: var(--sp-muted);
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+/* ================= EXPERIENCE BOX ================= */
+
+.footer-experience {
+  width: fit-content;
+
+  padding: 14px 18px;
+
+  background: var(--sp-card-2);
+  border: 1px solid var(--sp-border);
+  border-radius: 6px;
+}
+
+.footer-feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 45px;
+  height: 45px;
+
+  flex-shrink: 0;
+
+  background: var(--sp-primary);
+  color: var(--sp-white);
+
+  font-size: 20px;
+  border-radius: 5px;
+}
+
+.footer-experience h5 {
+  color: var(--sp-white);
+
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.footer-experience span {
+  color: var(--sp-muted);
+  font-size: 11px;
+}
+
+/* ================= FOOTER HEADINGS ================= */
+
+.footer-heading {
+  position: relative;
+
+  margin-bottom: 28px;
+  padding-bottom: 16px;
+
+  color: var(--sp-white);
+
+  font-family: var(--font-heading);
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+/* Heading underline */
+
+.footer-heading::after {
+  content: "";
+  position: absolute;
+
+  bottom: 0;
+  left: 0;
+
+  width: 32px;
+  height: 2px;
+
+  background: var(--sp-gold);
+}
+
+/* ================= FOOTER LINKS ================= */
+
+.footer-links li {
+  margin-bottom: 15px;
+}
+
+.footer-links li:last-child {
+  margin-bottom: 0;
+}
+
+.footer-links a {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  color: var(--sp-muted);
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+
+  text-decoration: none;
+  transition: var(--sp-transition);
+}
+
+.footer-links a i {
+  margin-top: 6px;
+
+  color: var(--sp-gold);
+
+  font-size: 9px;
+
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--sp-white);
+  transform: translateX(5px);
+}
+
+.footer-links a:hover i {
+  transform: translateX(2px);
+}
+
+/* ================= CONTACT INFORMATION ================= */
+
+.footer-info > i {
+  width: 20px;
+  margin-top: 4px;
+
+  flex-shrink: 0;
+
+  color: var(--sp-gold);
+  font-size: 17px;
+}
+
+.footer-info h6 {
+  margin-bottom: 6px;
+
+  color: var(--sp-white);
+
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.footer-info p {
+  color: var(--sp-muted);
+
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ================= FOOTER BOTTOM ================= */
+
+.footer-bottom {
+  padding: 20px 0;
+
+  background: var(--sp-secondary);
+
+  border-top: 1px solid var(--sp-border);
+}
+
+.footer-bottom p {
+  color: var(--sp-muted);
+
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.footer-bottom a {
+  color: var(--sp-white);
+  text-decoration: none;
+
+  transition: var(--sp-transition);
+}
+
+.footer-bottom a:hover {
+  color: var(--sp-gold);
+}
+
+/* ================= DEVELOPER CREDIT ================= */
+
+.developer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+
+  color: var(--sp-gold);
+
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: var(--sp-transition);
+}
+
+.developer-link i {
+  font-size: 10px;
+}
+
+a.developer-link:hover {
+  color: var(--sp-white);
+}
+
+/* ================= KEYBOARD ACCESSIBILITY ================= */
+
+.footer a:focus-visible {
+  outline: 2px solid var(--sp-gold);
+  outline-offset: 4px;
+}
+
+/* ================= TABLET RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+
+  .footer-cta {
+    padding: 40px 0;
+  }
+
+  .footer-main {
+    padding: 55px 0;
+  }
+
+  .footer-heading {
+    font-size: 23px;
+    margin-bottom: 22px;
+  }
+
+  .footer-about {
+    max-width: 100%;
+  }
+
+  .footer-cta-heading {
+    font-size: 36px;
+  }
+
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 575px) {
+
+  .footer-cta {
+    padding: 35px 0;
+  }
+
+  .footer-cta-tag {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .footer-cta-heading {
+    font-size: 29px;
+    line-height: 1.3;
+  }
+
+  .footer-cta p {
+    font-size: 13px;
+  }
+
+  .footer-main {
+    padding: 40px 0;
+  }
+
+  .footer-logo {
+    width: 55px;
+    height: 55px;
+  }
+
+  .footer-brand-name {
+    font-size: 17px;
+  }
+
+  .footer-brand-tagline {
+    font-size: 9px;
+  }
+
+  .footer-about {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .footer-heading {
+    font-size: 21px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+  }
+
+  .footer-links li {
+    margin-bottom: 12px;
+  }
+
+  .footer-links a {
+    font-size: 12px;
+    gap: 7px;
+  }
+
+  .footer-info h6 {
+    font-size: 13px;
+  }
+
+  .footer-info p {
+    font-size: 12px;
+  }
+
+  .footer-bottom {
+    padding: 16px 0;
+    text-align: center;
+  }
+
+  .footer-bottom p {
+    font-size: 11px;
+  }
+
+  .developer-link {
+    font-size: 12px;
+  }
+
+}
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .footer *,
+  .footer *::before,
+  .footer *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .footer-links a:hover,
+  .footer-links a:hover i {
+    transform: none;
+  }
+
+}
+
+/* ================= FOOTER END ================= */

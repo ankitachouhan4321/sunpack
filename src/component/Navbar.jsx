@@ -100,12 +100,12 @@ const Navbar = () => {
 
                     {/* Brand Logo */}
 
+
                     <Link
                         className="navbar-brand"
                         to="/"
                         onClick={handleNavClick}
                     >
-
                         <img
                             src="/img/logo.jpg"
                             alt="Sunpack Industries Logo"
@@ -113,18 +113,18 @@ const Navbar = () => {
                         />
 
                         <div className="brand-content">
+
                             <span className="brand-name">
-                                SUNPACK <br/>
-                                INDUSTRIES
+                                SUNPACK
                             </span>
 
                             <span className="brand-tagline">
-                                
+                                INDUSTRIES
                             </span>
+
                         </div>
 
                     </Link>
-
                     {/* Mobile Toggle */}
 
                     <button
@@ -286,13 +286,15 @@ const Navbar = () => {
                                 <Link
                                     className="header-btn"
                                     to="/contact"
-                                    onClick={handleNavClick}
+                                    href="tel:+919311662622"
                                 >
-                                    Request a Quote
-
-                                    <span className="header-btn-icon">
+                                    {/* <span className="header-btn-icon">
                                         <i className="fa-solid fa-arrow-right"></i>
-                                    </span>
+                                    </span> */}
+                                    <i className="fa-solid fa-phone-volume fa-beat"></i>
+                                    +91-9311662622
+
+                                   
 
                                 </Link>
 

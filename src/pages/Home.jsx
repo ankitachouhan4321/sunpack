@@ -27,7 +27,8 @@ const products = [
     {
         id: 2,
         name: "Brown Plain Packaging Box",
-        image: "/img/product2.webp",
+        image: "/img/hero.png",
+
         description:
             "Simple and dependable packaging boxes for everyday business requirements.",
         link: "/brown-plain-packaging-box"
@@ -35,7 +36,8 @@ const products = [
     {
         id: 3,
         name: "Printed Packaging Box",
-        image: "/img/product3.webp",
+        image: "/img/hero.png",
+
         description:
             "Attractive printed packaging for a distinctive product presentation.",
         link: "/printed-packaging-box"
@@ -43,7 +45,8 @@ const products = [
     {
         id: 4,
         name: "Corrugated Packaging Box",
-        image: "/img/product4.webp",
+        image: "/img/hero.png",
+
         description:
             "Practical packaging solutions for storage, handling and transportation.",
         link: "/corrugated-packaging-box"
@@ -59,7 +62,8 @@ const products = [
     {
         id: 6,
         name: "Kraft Packaging Box",
-        image: "/img/product6.webp",
+        image: "/img/hero.png",
+
         description:
             "Natural kraft packaging with a clean and minimal appearance.",
         link: "/kraft-packaging-box"
@@ -67,7 +71,8 @@ const products = [
     {
         id: 7,
         name: "Custom Packaging Box",
-        image: "/img/product7.webp",
+        image: "/img/hero.png",
+
         description:
             "Explore packaging solutions for your specific business requirements.",
         link: "/custom-packaging-box"
@@ -86,52 +91,61 @@ const marqueeItems = [
 const categories = [
     {
         name: "Handkerchief Packaging",
-        image: "/img/category1.webp",
+        image: "/img/hero.png",
         link: "/handkerchief-packaging-box"
     },
     {
         name: "Brown Plain Boxes",
-        image: "/img/category2.webp",
+        image: "/img/hero.png",
+
         link: "/brown-plain-packaging-box"
     },
     {
         name: "Printed Packaging Boxes",
-        image: "/img/category3.webp",
+        image: "/img/hero.png",
+
         link: "/printed-packaging-box"
     },
     {
         name: "Corrugated Boxes",
-        image: "/img/category4.webp",
+        image: "/img/hero.png",
+
         link: "/corrugated-box"
     },
     {
         name: "Gift Packaging Boxes",
-        image: "/img/category5.webp",
+        image: "/img/hero.png",
+
         link: "/gift-packaging-box"
     },
     {
         name: "Retail Packaging",
-        image: "/img/category6.webp",
+        image: "/img/hero.png",
+
         link: "/retail-packaging"
     },
     {
         name: "Custom Packaging",
-        image: "/img/category7.webp",
+        image: "/img/hero.png",
+
         link: "/custom-packaging"
     },
     {
         name: "Kraft Packaging Boxes",
-        image: "/img/category8.webp",
+        image: "/img/hero.png",
+
         link: "/kraft-packaging-box"
     },
     {
         name: "Industrial Packaging",
-        image: "/img/category9.webp",
+        image: "/img/hero.png",
+
         link: "/industrial-packaging"
     },
     {
         name: "Product Packaging",
-        image: "/img/category10.webp",
+        image: "/img/hero.png",
+
         link: "/product-packaging"
     }
 ];
