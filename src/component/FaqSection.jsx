@@ -95,7 +95,7 @@ const FaqSection = () => {
             <div className="container-xl">
                 {/* Heading */}
                 <div className="text-center mb-5">
-                    <h2 className="heading faq-heading mx-auto">
+                    <h2 className="heading faq-heading mx-auto" data-aos="fade-up">
                         Frequently asked questions
                         <br />
                         from our support
@@ -104,14 +104,14 @@ const FaqSection = () => {
 
                 {/* FAQ Grid */}
                 <div className="row g-4">
-                    <div className="col-lg-6">
+                    <div className="col-lg-6" data-aos="fade-right">
                         <div className="d-flex flex-column gap-4">
                             {leftFaqs.map((item) => renderFaqCard(item))}
                         </div>
                     </div>
 
                     <div className="col-lg-6">
-                        <div className="d-flex flex-column gap-4">
+                        <div className="d-flex flex-column gap-4" data-aos="fade-left">
                             {rightFaqs.map((item) => renderFaqCard(item))}
                         </div>
                     </div>

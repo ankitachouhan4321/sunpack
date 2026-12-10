@@ -8,10 +8,27 @@ import Contact from './pages/Contact';
 import Navbar from './component/Navbar';
 import Footer from './component/Footer';
 
+import { useEffect } from "react";
+import AOS from "aos";
+import "aos/dist/aos.css";
+
 
 
 const App = () => {
+  useEffect(() => {
+    AOS.init({
+      duration: 800,
+      offset: 80,
+      easing: "ease-in-out",
+      once: true,
+      mirror: false,
+      delay: 0
+    });
+  }, []);
+  
   return (
+
+    
     <>
 
       <Navbar/>

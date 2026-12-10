@@ -541,7 +541,7 @@ const Home = () => {
 
 
             {/* prod-cate start */}
-            <section className="product-category py-5">
+            <section className="product-category py-5 " data-aos="fade-up">
 
                 <div className="container-xl">
 
@@ -569,7 +569,7 @@ const Home = () => {
 
                         {categories.map((item) => (
 
-                            <div className="col" key={item.link}>
+                            <div className="col" key={item.link} >
 
                                 <Link
                                     to={item.link}
@@ -583,6 +583,7 @@ const Home = () => {
                                             alt={item.name}
                                             className="w-100 h-100 object-fit-cover"
                                             loading="lazy"
+                                            data-aos="zoom-in"
                                         />
 
                                     </div>
@@ -617,7 +618,7 @@ const Home = () => {
 
                         <div className="col-lg-6">
 
-                            <div className="about-image-wrap position-relative">
+                            <div className="about-image-wrap position-relative" data-aos="zoom-in">
 
                                 {/* Decorative Background */}
 
@@ -634,7 +635,7 @@ const Home = () => {
 
                                 {/* Establishment Card */}
 
-                                <div className="about-year">
+                                <div className="about-year" >
 
                                     <i className="fa-solid fa-industry"></i>
 
@@ -670,7 +671,7 @@ const Home = () => {
 
                             <div className="about-content">
 
-                                <div className="sub-tag d-inline-flex align-items-center gap-2 mb-3">
+                                <div className="sub-tag d-inline-flex align-items-center gap-2 mb-3" data-aos="fade-right">
 
                                     <span></span>
 
@@ -678,7 +679,7 @@ const Home = () => {
 
                                 </div>
 
-                                <h2 className="heading mb-4">
+                                <h2 className="heading mb-4" data-aos="fade-right"> 
 
                                     Packaging Excellence,
                                     <br className="d-none d-xl-block" />
@@ -687,7 +688,7 @@ const Home = () => {
 
                                 </h2>
 
-                                <p className="about-description">
+                                <p className="about-description" data-aos="fade-up">
 
                                     Established in 2005, <strong>Sunpack Industries</strong> is
                                     a manufacturer and supplier of quality packaging
@@ -697,7 +698,7 @@ const Home = () => {
 
                                 </p>
 
-                                <p className="about-description">
+                                <p className="about-description" data-aos="fade-up">
 
                                     Our product range includes printed packaging boxes,
                                     printed carton boxes, plain packaging boxes,
@@ -708,7 +709,7 @@ const Home = () => {
 
                                 </p>
 
-                                <p className="about-description">
+                                <p className="about-description" data-aos="fade-up">
 
                                     With careful manufacturing, organized warehousing
                                     and a widespread distribution network, we strive
@@ -720,7 +721,7 @@ const Home = () => {
 
                                 {/* ================= BUTTON ================= */}
 
-                                <div className="d-flex align-items-center flex-wrap gap-4 pt-2">
+                                <div className="d-flex align-items-center flex-wrap gap-4 pt-2" data-aos="fade-up">
 
                                     <Link
                                         to="/about"
@@ -733,7 +734,7 @@ const Home = () => {
 
                                     </Link>
 
-                                    <div className="about-trust">
+                                    <div className="about-trust" data-aos="fade-up">
 
                                         <strong>Since 2005</strong>
 
@@ -765,22 +766,22 @@ const Home = () => {
                         {/* ================= LEFT CONTENT ================= */}
 
                         <div className="col-lg-6">
-                            <div class="sub-tag d-inline-flex align-items-center gap-2 mb-3 text-uppercase"><span></span>Our Manufacturing & Production</div>
+                            <div class="sub-tag d-inline-flex align-items-center gap-2 mb-3 text-uppercase" data-aos="fade-right"><span></span>Our Manufacturing & Production</div>
                            
 
-                            <h2 className="heading mb-4">
+                            <h2 className="heading mb-4" data-aos="fade-right">
                                 Precision in Production.
                                 Quality in Every Box.
                             </h2>
 
-                            <p className="manufacturing-text">
+                            <p className="manufacturing-text" data-aos="fade-up">
                                 Since 2005, Sunpack Industries has been
                                 manufacturing and supplying quality packaging
                                 boxes for diverse commercial, retail and
                                 industrial requirements.
                             </p>
 
-                            <p className="manufacturing-text">
+                            <p className="manufacturing-text" data-aos="fade-up">
                                 Our manufacturing approach focuses on suitable
                                 material selection, accurate box construction,
                                 attractive printing and careful finishing.
@@ -790,7 +791,7 @@ const Home = () => {
                                 packaging solutions.
                             </p>
 
-                            <p className="manufacturing-text">
+                            <p className="manufacturing-text" data-aos="fade-up">
                                 From production and assembly to organized
                                 warehousing and dispatch, we focus on maintaining
                                 product quality and reliable supply to businesses
@@ -803,7 +804,7 @@ const Home = () => {
 
                                 {manfeatures.map((item) => (
 
-                                    <div className="col" key={item.title}>
+                                    <div className="col" key={item.title} data-aos="zoom-in">
 
                                         <div className="manufacturing-feature">
 
@@ -869,7 +870,7 @@ const Home = () => {
 
                     {/* ================= PRODUCTION PROCESS ================= */}
 
-                    <div className="manufacturing-process rounded-4 p-4 p-lg-5 mt-5">
+                    <div className="manufacturing-process rounded-4 p-4 p-lg-5 mt-5" data-aos="zoom-in">
 
                         <div className="row row-cols-1 row-cols-sm-2 row-cols-lg-4 gy-4">
 
@@ -1085,16 +1086,16 @@ const Home = () => {
 
                     <div className="text-center mb-5">
 
-                        <span className="sub-tag d-inline-block mb-2">
+                        <span className="sub-tag d-inline-block mb-2" data-aos="fade-up">
                             <span></span>
                             WHY CHOOSE SUNPACK INDUSTRIES
                         </span>
 
-                        <h2 className="heading mb-3">
+                        <h2 className="heading mb-3" data-aos="fade-up">
                             Quality Packaging. Dependable Solutions.
                         </h2>
 
-                        <p className="why-intro mx-auto mb-0">
+                        <p className="why-intro mx-auto mb-0" data-aos="fade-up">
                             Since 2005, Sunpack Industries has been delivering
                             reliable packaging solutions with manufacturing
                             expertise, a focus on quality and a widespread
@@ -1111,7 +1112,7 @@ const Home = () => {
 
                         {features.map((item, index) => (
 
-                            <div className="col" key={index}>
+                            <div className="col" key={index} data-aos="fade-up">
 
                                 <div className="why-card h-100 p-4 rounded-3">
 
@@ -1188,11 +1189,11 @@ const Home = () => {
                         {galleryColumns.map((column, columnIndex) => (
 
                             <div
-                                className="col-6 col-lg-3"
+                                className="col-6 col-lg-3" 
                                 key={columnIndex}
                             >
 
-                                <div className="gallery-column d-flex flex-column gap-3 h-100">
+                                <div className="gallery-column d-flex flex-column gap-3 h-100" data-aos="zoom-in">
 
                                     {column.map((item) => (
 

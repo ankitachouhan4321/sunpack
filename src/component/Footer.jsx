@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import FixedIcons from '../component/FixedIcons'
 
 const quickLinks = [
     { name: "Home", link: "/" },
@@ -38,7 +39,7 @@ const productLinks = [
 const Footer = () => {
 
     return (
-
+        <>
         <footer className="footer">
 
             {/* ================= FOOTER CTA ================= */}
@@ -361,6 +362,10 @@ const Footer = () => {
             </div>
 
         </footer>
+
+        <FixedIcons/>
+     
+        </>
 
     );
 

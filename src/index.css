@@ -32,6 +32,7 @@
   --sp-card-2: rgba(255, 255, 255, 0.08);
   --sp-card-dark: #1c2b50;
 
+  
   /* Borders */
   --sp-border: rgba(255, 255, 255, 0.15);
   --sp-border-light: #dce2ee;
@@ -67,6 +68,12 @@
 --sp-gallery-green: #dcebd9;
 --sp-gallery-blue: #dce9fa;
 --sp-gallery-cream: #f5e5ce;
+
+/* Fixed Contact Icon Colors */
+
+--sp-whatsapp: #128c4e;
+--sp-whatsapp-hover: #087a40;
+--sp-whatsapp-shadow: rgba(18, 140, 78, 0.35);
 }
 
 
@@ -3151,7 +3158,7 @@ a.developer-link:hover {
   width: 100%;
   border: 0;
   background: transparent;
-  padding: 22px 24px;
+  padding: 14px 18px;
 
   display: flex;
   align-items: center;
@@ -3727,3 +3734,295 @@ a.developer-link:hover {
 
 /* ================= GALLERY END ================= */
 /* gallery end */
+
+/* ================= FIXED ICONS START ================= */
+
+.fixed-icons {
+  position: fixed;
+  right: 20px;
+  bottom: 95px;
+  z-index: 1040;
+}
+
+/* ================= COMMON ICON ================= */
+
+.fixed-icon {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  width: 54px;
+  height: 54px;
+
+  border-radius: 12px;
+
+  color: var(--sp-white);
+  text-decoration: none;
+
+  box-shadow: var(--sp-shadow-md);
+
+  overflow: hidden;
+
+  transition:
+    width 0.35s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ================= ICON SYMBOL ================= */
+
+.fixed-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 54px;
+  height: 54px;
+
+  flex-shrink: 0;
+  font-size: 21px;
+}
+
+/* ================= EXPANDABLE LABEL ================= */
+
+.fixed-label {
+  opacity: 0;
+  white-space: nowrap;
+
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+
+  padding-left: 18px;
+
+  transition: opacity 0.2s ease;
+}
+
+/* ================= WHATSAPP ================= */
+
+.whatsapp-icon {
+  background: var(--sp-whatsapp);
+  animation: whatsappPulse 2.5s infinite;
+}
+
+.whatsapp-icon .fixed-symbol {
+  font-size: 29px;
+}
+
+/* ================= CALL ================= */
+
+.call-icon {
+  background: var(--sp-gradient);
+}
+
+.call-icon:hover .fixed-symbol i {
+  animation: phoneRing 0.6s ease;
+}
+
+/* ================= HOVER EXPAND ================= */
+
+.fixed-icon:hover,
+.fixed-icon:focus-visible {
+  width: 186px;
+
+  color: var(--sp-white);
+
+  box-shadow: var(--sp-shadow-lg);
+}
+
+.fixed-icon:hover .fixed-label,
+.fixed-icon:focus-visible .fixed-label {
+  opacity: 1;
+}
+
+.whatsapp-icon:hover {
+  background: var(--sp-whatsapp-hover);
+  animation: none;
+}
+
+/* ================= WHATSAPP PULSE ================= */
+
+@keyframes whatsappPulse {
+
+  0% {
+    box-shadow: 0 0 0 0 var(--sp-whatsapp-shadow);
+  }
+
+  70% {
+    box-shadow: 0 0 0 12px transparent;
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+
+}
+
+/* ================= PHONE ANIMATION ================= */
+
+@keyframes phoneRing {
+
+  0%, 100% {
+    transform: rotate(0);
+  }
+
+  20%, 60% {
+    transform: rotate(-15deg);
+  }
+
+  40%, 80% {
+    transform: rotate(15deg);
+  }
+
+}
+
+/* ================= BACK TO TOP ================= */
+
+.back-top {
+  position: fixed;
+  right: 20px;
+  bottom: 22px;
+  z-index: 1040;
+
+  width: 54px;
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 3px;
+  border: 0;
+  border-radius: 50%;
+
+  background: conic-gradient(
+    var(--sp-primary) var(--scroll-progress, 0%),
+    var(--sp-border-light) 0
+  );
+
+  box-shadow: var(--sp-shadow-md);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transform: translateY(15px);
+  transition: var(--sp-transition);
+
+  cursor: pointer;
+}
+
+/* Back to top visible */
+
+.back-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Inner Circle */
+
+.back-top-inner {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--sp-white);
+  color: var(--sp-primary);
+
+  border-radius: 50%;
+  font-size: 20px;
+
+  transition: var(--sp-transition);
+}
+
+/* Back to top hover */
+
+.back-top:hover .back-top-inner {
+  background: var(--sp-primary);
+  color: var(--sp-white);
+}
+
+.back-top:hover {
+  transform: translateY(-4px);
+}
+
+/* ================= ACCESSIBILITY ================= */
+
+.fixed-icon:focus-visible,
+.back-top:focus-visible {
+  outline: 2px solid var(--sp-gold);
+  outline-offset: 4px;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 575px) {
+
+  .fixed-icons {
+    right: 12px;
+    bottom: 80px;
+    gap: 10px !important;
+  }
+
+  .fixed-icon,
+  .fixed-symbol {
+    width: 46px;
+    height: 46px;
+  }
+
+  .fixed-icon {
+    border-radius: 10px;
+  }
+
+  .fixed-symbol {
+    font-size: 18px;
+  }
+
+  .whatsapp-icon .fixed-symbol {
+    font-size: 25px;
+  }
+
+  .fixed-label {
+    display: none;
+  }
+
+  .fixed-icon:hover,
+  .fixed-icon:focus-visible {
+    width: 46px;
+  }
+
+  .back-top {
+    width: 46px;
+    height: 46px;
+
+    right: 12px;
+    bottom: 18px;
+  }
+
+  .back-top-inner {
+    font-size: 17px;
+  }
+
+}
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .fixed-icon,
+  .fixed-label,
+  .fixed-symbol i,
+  .back-top,
+  .back-top-inner {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}
+
+/* ================= FIXED ICONS END ================= */
