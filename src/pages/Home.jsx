@@ -2,6 +2,180 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { FreeMode, A11y } from "swiper/modules";
+import Map from '../component/Map'
+import FaqSection from '../component/FaqSection'
+
+
+const galleryColumns = [
+    [
+        {
+            id: 1,
+            name: "Rectangular Corrugated Packaging Box",
+            image: "/img/gal1.png",
+            size: "gallery-small",
+            color: "gallery-lavender"
+        },
+        {
+            id: 2,
+            name: "Printed Corrugated Gift Box",
+            image: "/img/gal2.png",
+            size: "gallery-large",
+            color: "gallery-peach"
+        }
+    ],
+    [
+        {
+            id: 3,
+            name: "Handkerchief Packaging Box",
+            image: "/img/gal3.png",
+            size: "gallery-large",
+            color: "gallery-pink"
+        },
+        {
+            id: 4,
+            name: "Printed Fruit Packaging Box",
+            image: "/img/gal4.png",
+            size: "gallery-small",
+            color: "gallery-grey"
+        }
+    ],
+    [
+        {
+            id: 5,
+            name: "Customized Printed Mailer Box",
+            image: "/img/gal5.png",
+            size: "gallery-medium",
+            color: "gallery-peach"
+        },
+        {
+            id: 6,
+            name: "Wi-Fi Router Packaging Box",
+            image: "/img/gal6.png",
+            size: "gallery-medium",
+            color: "gallery-purple"
+        }
+    ],
+    [
+        {
+            id: 7,
+            name: "Customized Set-Top Box Packaging",
+            image: "/img/gal7.png",
+            size: "gallery-short",
+            color: "gallery-lavender"
+        },
+        {
+            id: 8,
+            name: "Plain Corrugated Packaging Box",
+            image: "/img/gal8.png",
+            size: "gallery-tall",
+            color: "gallery-peach"
+        }
+    ]
+];
+
+const features = [
+    {
+        icon: "fa-industry",
+        title: "Experience Since 2005",
+        description:
+            "Years of expertise in manufacturing and supplying quality packaging boxes for diverse business requirements."
+    },
+    {
+        icon: "fa-shield-halved",
+        title: "Quality Packaging",
+        description:
+            "Carefully manufactured packaging boxes designed for dependable performance and product protection."
+    },
+    {
+        icon: "fa-boxes-stacked",
+        title: "Wide Product Range",
+        description:
+            "A comprehensive range of printed packaging boxes, plain boxes, corrugated boxes and printed cartons."
+    },
+    {
+        icon: "fa-sliders",
+        title: "Customized Solutions",
+        description:
+            "Customized packaging solutions suited to different product sizes, designs and branding requirements."
+    },
+    {
+        icon: "fa-warehouse",
+        title: "Organized Warehousing",
+        description:
+            "Careful assembly, handling and proper storage of finished packaging products before shipment."
+    },
+    {
+        icon: "fa-truck-fast",
+        title: "Reliable Distribution",
+        description:
+            "A widespread distribution network that helps us supply packaging products across different regions of India."
+    },
+    {
+        icon: "fa-box-open",
+        title: "Product Protection",
+        description:
+            "Functional packaging solutions designed to support safe product storage, handling and transportation."
+    },
+    {
+        icon: "fa-palette",
+        title: "Attractive Presentation",
+        description:
+            "Professionally designed printed packaging that complements your products and strengthens brand presentation."
+    },
+    {
+        icon: "fa-handshake",
+        title: "Customer-Focused Approach",
+        description:
+            "A commitment to understanding business requirements and providing suitable packaging solutions."
+    }
+];
+
+const manfeatures = [
+    {
+        icon: "fa-industry",
+        title: "Manufacturing Expertise"
+    },
+    {
+        icon: "fa-layer-group",
+        title: "Quality Raw Materials"
+    },
+    {
+        icon: "fa-boxes-stacked",
+        title: "Customized Production"
+    },
+    {
+        icon: "fa-shield-halved",
+        title: "Quality & Finishing"
+    }
+];
+
+const process = [
+    {
+        icon: "fa-layer-group",
+        title: "Material Selection",
+        description:
+            "Suitable packaging materials selected according to product requirements."
+    },
+    {
+        icon: "fa-print",
+        title: "Printing & Production",
+        description:
+            "Box production and printing focused on functionality and presentation."
+    },
+    {
+        icon: "fa-box-open",
+        title: "Finishing & Assembly",
+        description:
+            "Careful assembly and finishing for dependable packaging products."
+    },
+    {
+        icon: "fa-truck-fast",
+        title: "Storage & Dispatch",
+        description:
+            "Organized warehousing and distribution across different regions of India."
+    }
+];
+
 
 import "swiper/css";
 import "swiper/css/free-mode";
@@ -146,16 +320,22 @@ const slides = [
     {
         id: 1,
         image: "/img/banner1.png",
+        image2: "/img/banner1short.png",
+
         alt: "Sunpack Industries Premium Packaging Solutions"
     },
     {
         id: 2,
         image: "/img/banner1.png",
+        image2: "/img/banner1short.png",
+
         alt: "Sunpack Industries Quality Packaging Boxes"
     },
     {
         id: 3,
         image: "/img/banner1.png",
+        image2: "/img/banner1short.png",
+
         alt: "Sunpack Industries Packaging Manufacturer and Supplier"
     }
 ];
@@ -166,7 +346,7 @@ const Home = () => {
         <>
             {/* hero start */}
             <section
-                className="hero"
+                className="hero hero1"
                 aria-label="Sunpack Industries Featured Banners"
             >
                 <Swiper
@@ -212,6 +392,79 @@ const Home = () => {
 
                                 <img
                                     src={slide.image}
+                                    alt={slide.alt}
+                                    className="hero-banner w-100 d-block"
+
+                                    loading={
+                                        index === 0
+                                            ? "eager"
+                                            : "lazy"
+                                    }
+
+                                    fetchPriority={
+                                        index === 0
+                                            ? "high"
+                                            : "auto"
+                                    }
+                                />
+
+                            </div>
+
+                        </SwiperSlide>
+
+                    ))}
+
+                </Swiper>
+
+            </section>
+
+            <section
+                className="hero hero2"
+                aria-label="Sunpack Industries Featured Banners"
+            >
+                <Swiper
+                    modules={[
+                        Autoplay,
+                        Pagination,
+                        EffectFade,
+                        A11y
+                    ]}
+
+                    slidesPerView={1}
+
+                    loop={true}
+
+                    speed={1000}
+
+                    effect="fade"
+
+                    fadeEffect={{
+                        crossFade: true
+                    }}
+
+                    autoplay={{
+                        delay: 5000,
+                        disableOnInteraction: false,
+                        pauseOnMouseEnter: true
+                    }}
+
+                    pagination={{
+                        clickable: true
+                    }}
+
+                    grabCursor={true}
+
+                    className="hero-slider"
+                >
+
+                    {slides.map((slide, index) => (
+
+                        <SwiperSlide key={slide.id}>
+
+                            <div className="hero-slide">
+
+                                <img
+                                    src={slide.image2}
                                     alt={slide.alt}
                                     className="hero-banner w-100 d-block"
 
@@ -353,8 +606,7 @@ const Home = () => {
 
 
             {/* about-sec start */}
-           
-
+    
             <section className="about-section py-5" id="about">
 
                 <div className="container-xl">
@@ -501,7 +753,158 @@ const Home = () => {
 
             </section>
             {/* about-sec end */}
-            
+
+            {/* manufacturing start */}
+
+            <section className="manufacturing py-5">
+
+                <div className="container-xl">
+
+                    <div className="row align-items-center gy-5 gx-lg-5">
+
+                        {/* ================= LEFT CONTENT ================= */}
+
+                        <div className="col-lg-6">
+                            <div class="sub-tag d-inline-flex align-items-center gap-2 mb-3 text-uppercase"><span></span>Our Manufacturing & Production</div>
+                           
+
+                            <h2 className="heading mb-4">
+                                Precision in Production.
+                                Quality in Every Box.
+                            </h2>
+
+                            <p className="manufacturing-text">
+                                Since 2005, Sunpack Industries has been
+                                manufacturing and supplying quality packaging
+                                boxes for diverse commercial, retail and
+                                industrial requirements.
+                            </p>
+
+                            <p className="manufacturing-text">
+                                Our manufacturing approach focuses on suitable
+                                material selection, accurate box construction,
+                                attractive printing and careful finishing.
+                                Our product range includes printed packaging
+                                boxes, printed carton boxes, plain packaging
+                                boxes, corrugated boxes and customized
+                                packaging solutions.
+                            </p>
+
+                            <p className="manufacturing-text">
+                                From production and assembly to organized
+                                warehousing and dispatch, we focus on maintaining
+                                product quality and reliable supply to businesses
+                                across India.
+                            </p>
+
+                            {/* Manufacturing Highlights */}
+
+                            <div className="row row-cols-2 row-cols-sm-4 g-3 my-4">
+
+                                {manfeatures.map((item) => (
+
+                                    <div className="col" key={item.title}>
+
+                                        <div className="manufacturing-feature">
+
+                                            <div className="manufacturing-icon d-flex align-items-center justify-content-center rounded-3 mb-3">
+
+                                                <i className={`fa-solid ${item.icon}`}></i>
+
+                                            </div>
+
+                                            <h3 className="mb-0">
+                                                {item.title}
+                                            </h3>
+
+                                        </div>
+
+                                    </div>
+
+                                ))}
+
+                            </div>
+
+                           
+
+                        </div>
+
+                        {/* ================= RIGHT IMAGE ================= */}
+
+                        <div className="col-lg-6">
+
+                            <div className="manufacturing-image-wrap position-relative">
+
+                                {/* Main Manufacturing Image */}
+
+                                <img
+                                    src="/img/manu.png"
+                                    alt="Corrugated cardboard packaging box manufacturing and production"
+                                    className="manufacturing-image w-100 d-block rounded-4"
+                                    loading="lazy"
+                                />
+
+                                {/* Small Circular Image */}
+
+                                <div className="manufacturing-small rounded-circle overflow-hidden">
+
+                                    <img
+                                        src="/img/manu2.png"
+                                        alt="Corrugated cardboard sheets used for packaging boxes"
+                                        className="w-100 h-100 object-fit-cover"
+                                        loading="lazy"
+                                    />
+
+                                </div>
+
+                                {/* Establishment Card */}
+
+                         
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    {/* ================= PRODUCTION PROCESS ================= */}
+
+                    <div className="manufacturing-process rounded-4 p-4 p-lg-5 mt-5">
+
+                        <div className="row row-cols-1 row-cols-sm-2 row-cols-lg-4 gy-4">
+
+                            {process.map((item) => (
+
+                                <div className="col" key={item.title}>
+
+                                    <div className="process-item text-center h-100 px-lg-3">
+
+                                        <i className={`fa-solid ${item.icon} mb-3`}></i>
+
+                                        <h3 className="mb-2">
+                                            {item.title}
+                                        </h3>
+
+                                        <p className="mb-0">
+                                            {item.description}
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            ))}
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            {/* manufacturing end */}
+
 
             {/* product-sec start */}
             <section className="popular-products py-5">
@@ -672,6 +1075,175 @@ const Home = () => {
 
             </section>
             {/* product-sec end */}
+
+            {/* why-choose start */}
+            <section className="why-choose py-5">
+
+                <div className="container-xl">
+
+                    {/* ================= SECTION HEADING ================= */}
+
+                    <div className="text-center mb-5">
+
+                        <span className="sub-tag d-inline-block mb-2">
+                            <span></span>
+                            WHY CHOOSE SUNPACK INDUSTRIES
+                        </span>
+
+                        <h2 className="heading mb-3">
+                            Quality Packaging. Dependable Solutions.
+                        </h2>
+
+                        <p className="why-intro mx-auto mb-0">
+                            Since 2005, Sunpack Industries has been delivering
+                            reliable packaging solutions with manufacturing
+                            expertise, a focus on quality and a widespread
+                            distribution network.
+                        </p>
+
+                        <div className="why-line mx-auto mt-4"></div>
+
+                    </div>
+
+                    {/* ================= FEATURES ================= */}
+
+                    <div className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+                        {features.map((item, index) => (
+
+                            <div className="col" key={index}>
+
+                                <div className="why-card h-100 p-4 rounded-3">
+
+                                    <div className="d-flex align-items-start gap-3">
+
+                                        <div className="why-icon d-flex align-items-center justify-content-center flex-shrink-0 rounded-3">
+
+                                            <i className={`fa-solid ${item.icon}`}></i>
+
+                                        </div>
+
+                                        <div>
+
+                                            <h3 className="why-title mb-2">
+                                                {item.title}
+                                            </h3>
+
+                                            <p className="why-description mb-0">
+                                                {item.description}
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        ))}
+
+                    </div>
+
+                </div>
+
+            </section>
+            {/* why-choose end */}
+
+{/* gallery start */}
+            <section className="gallery-section py-5">
+
+                <div className="container px-3 px-lg-4">
+
+                    {/* ================= HEADING ================= */}
+
+                    <div className="text-center mb-5">
+
+                        <div className="sub-tag d-inline-flex align-items-center gap-2 mb-3">
+
+                            <span></span>
+
+                            Our Packaging Gallery
+
+                        </div>
+                      
+
+                        <h2 className="heading mb-3">
+                            Packaging Crafted to Impress
+                        </h2>
+
+                        {/* <p className="gallery-intro mx-auto mb-0">
+                            Explore our collection of printed cartons,
+                            corrugated boxes, plain packaging and customized
+                            packaging solutions designed for diverse
+                            business requirements.
+                        </p> */}
+
+                    </div>
+
+                    {/* ================= GALLERY GRID ================= */}
+
+                    <div className="row g-3">
+
+                        {galleryColumns.map((column, columnIndex) => (
+
+                            <div
+                                className="col-6 col-lg-3"
+                                key={columnIndex}
+                            >
+
+                                <div className="gallery-column d-flex flex-column gap-3 h-100">
+
+                                    {column.map((item) => (
+
+                                        <figure
+                                            key={item.id}
+                                            className={`gallery-card ${item.size} ${item.color} rounded-4 overflow-hidden position-relative d-flex flex-column mb-0`}
+                                        >
+
+                                            {/* Product Image */}
+
+                                            <div className="gallery-image flex-grow-1 overflow-hidden">
+
+                                                <img
+                                                    src={item.image}
+                                                    alt={item.name}
+                                                    className="w-100 h-100 d-block"
+                                                    loading="lazy"
+                                                />
+
+                                            </div>
+
+                                            {/* Product Name */}
+
+                                            <figcaption className="gallery-name text-center px-3 py-3">
+
+                                                {item.name}
+
+                                            </figcaption>
+
+                                        </figure>
+
+                                    ))}
+
+                                </div>
+
+                            </div>
+
+                        ))}
+
+                    </div>
+
+                </div>
+
+            </section>
+{/* gallery end */}
+
+            <FaqSection/>
+
+            {/* map start */}
+            <Map/>
+            {/* map end */}
 
         </>
     )
