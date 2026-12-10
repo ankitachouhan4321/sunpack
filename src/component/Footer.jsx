@@ -3,23 +3,35 @@ import { Link } from "react-router-dom";
 
 const quickLinks = [
     { name: "Home", link: "/" },
-    { name: "About Us", link: "/about" },
-    { name: "Our Products", link: "/products" },
-    { name: "Contact Us", link: "/contact" }
+    { name: "About Us", link: "/" },
+    { name: "Our Products", link: "/" },
+    { name: "Contact Us", link: "/" }
 ];
+
+const phoneNumber = "+91-9311662622";
+const emailAddress = "abc@gmail.com";
+const workingHours = "10:am to 06:pm";
 
 const productLinks = [
     {
-        name: "Handkerchief Packaging Boxes",
-        link: "/handkerchief-packaging-box"
+        name: "Printed Packaging Box",
+        link: "/"
     },
     {
-        name: "Brown Plain Packaging Boxes",
-        link: "/brown-plain-packaging-box"
+        name: "Printed Carton Box",
+        link: "/"
     },
     {
-        name: "Explore Packaging Solutions",
-        link: "/products"
+        name: "Plain Packaging Box",
+        link: "/"
+    },
+    {
+        name: "Corrugated Boxes",
+        link: "/"
+    },
+    {
+        name: "Customized Boxes",
+        link: "/"
     }
 ];
 
@@ -92,7 +104,7 @@ const Footer = () => {
                             >
 
                                 <img
-                                    src="/img/logo.webp"
+                                    src="/img/logo.png"
                                     alt="Sunpack Industries Logo"
                                     className="footer-logo"
                                 />
@@ -100,12 +112,13 @@ const Footer = () => {
                                 <div>
 
                                     <span className="footer-brand-name">
-                                        SUNPACK INDUSTRIES
+                                        SUNPACK
+                                    </span>
+                                    <span className="footer-brand-tagline">
+                                        INDUSTRIES
                                     </span>
 
-                                    <span className="footer-brand-tagline">
-                                        Your Trusted Packaging Partner
-                                    </span>
+
 
                                 </div>
 
@@ -179,7 +192,7 @@ const Footer = () => {
 
                         {/* ================= PRODUCT LINKS ================= */}
 
-                        <div className="col-lg-3 col-md-6 col-6">
+                        <div className="col-lg-2 col-md-6 col-6">
 
                             <h3 className="footer-heading">
                                 Our Products
@@ -209,55 +222,93 @@ const Footer = () => {
 
                         {/* ================= CONTACT & INFORMATION ================= */}
 
-                        <div className="col-lg-3 col-md-6">
+                        <div className="col-lg-4 col-md-6">
 
                             <h3 className="footer-heading">
                                 Get in Touch
                             </h3>
 
+                           
+
+                            {/* ================= PHONE NUMBER ================= */}
+
                             <div className="footer-info d-flex align-items-start gap-3 mb-4">
 
-                                <i className="fa-solid fa-boxes-stacked"></i>
+                                <i className="fa-solid fa-phone-volume"></i>
 
                                 <div>
 
-                                    <h6>Quality Packaging</h6>
+                                    {/* <h6>Call Us</h6> */}
+
+                                    <a href={`tel:${phoneNumber}`}>
+                                        {phoneNumber}
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            {/* ================= EMAIL ADDRESS ================= */}
+
+                            <div className="footer-info d-flex align-items-start gap-3 mb-4">
+
+                                <i className="fa-solid fa-envelope"></i>
+
+                                <div>
+
+                                    {/* <h6>Email Us</h6> */}
+
+                                    <a href={`mailto:${emailAddress}`}>
+                                        {emailAddress}
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            {/* ================= BUSINESS HOURS ================= */}
+
+                            <div className="footer-info d-flex align-items-start gap-3 mb-4">
+
+                                <i className="fa-regular fa-clock"></i>
+
+                                <div>
+
+                                    {/* <h6>Working Hours</h6> */}
+
+                                    <p className="mb-1">
+                                        Monday - Sunday
+                                    </p>
 
                                     <p className="mb-0">
-                                        Packaging solutions for your
-                                        business requirements.
+                                        {workingHours}
                                     </p>
 
                                 </div>
 
                             </div>
 
+                            {/* ================= ENQUIRY BUTTON ================= */}
+
+                            {/* ================= ADDRESS ================= */}
+
                             <div className="footer-info d-flex align-items-start gap-3 mb-4">
 
-                                <i className="fa-solid fa-truck-fast"></i>
+                                <i className="fa-solid fa-location-dot"></i>
 
                                 <div>
 
-                                    <h6>Wide Distribution Network</h6>
+                                    {/* <h6>Our Address</h6> */}
 
                                     <p className="mb-0">
-                                        Serving businesses across India.
+                                        Plot No. 94, Matiala Industrial Area,
+                                        Near Aggarwal Dhaba, Uttam Nagar,
+                                        New Delhi - 110059, India.
                                     </p>
 
                                 </div>
 
                             </div>
-
-                            <Link
-                                to="/contact"
-                                className="sec-btn"
-                            >
-
-                                Send Enquiry
-
-                                <i className="fa-solid fa-arrow-right"></i>
-
-                            </Link>
 
                         </div>
 
@@ -288,16 +339,18 @@ const Footer = () => {
                         </p>
 
                         <p className="mb-0">
+                            
 
                             Designed by{" "}
-
+                            <a href="https://viraladsmedia.com/">
                             <span className="developer-link">
 
-                                Viral Ads Media
-
+                                    Viral Ads Media
                                 <i className="fa-solid fa-arrow-up-right-from-square ms-1"></i>
 
                             </span>
+                            </a>
+                           
 
                         </p>
 

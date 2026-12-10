@@ -18,222 +18,146 @@ import "swiper/css/effect-fade";
 const products = [
     {
         id: 1,
-        name: "Handkerchief Packaging Box",
-        image: "/img/hero.png",
+        name: "Customized Tube Light Packaging Box",
+        image: "/img/Printed/1.png",
         description:
-            "Quality packaging boxes designed for attractive and professional product presentation.",
-        link: "/handkerchief-packaging-box"
+            "Custom printed packaging boxes designed for secure storage and attractive presentation of tube lights and LED battens.",
+        link: "/customized-tube-light-packaging-box"
     },
     {
         id: 2,
-        name: "Brown Plain Packaging Box",
-        image: "/img/hero.png",
-
+        name: "Handkerchief Packaging Box",
+        image: "/img/Printed/2.png",
         description:
-            "Simple and dependable packaging boxes for everyday business requirements.",
-        link: "/brown-plain-packaging-box"
+            "Premium window-style packaging boxes designed to showcase handkerchiefs with an elegant retail presentation.",
+        link: "/handkerchief-packaging-box"
     },
     {
         id: 3,
-        name: "Printed Packaging Box",
-        image: "/img/hero.png",
-
+        name: "Fruit Valley Packaging Box",
+        image: "/img/Printed/3.png",
         description:
-            "Attractive printed packaging for a distinctive product presentation.",
-        link: "/printed-packaging-box"
+            "Attractive printed fruit packaging boxes designed for convenient handling, storage and fresh fruit presentation.",
+        link: "/fruit-valley-packaging-box"
     },
     {
         id: 4,
-        name: "Corrugated Packaging Box",
-        image: "/img/hero.png",
-
+        name: "Corrugated Paper Carton Box",
+        image: "/img/carton/1.png",
         description:
-            "Practical packaging solutions for storage, handling and transportation.",
-        link: "/corrugated-packaging-box"
+            "Durable corrugated carton boxes with internal partitions for organized storage and protection of individual products.",
+        link: "/corrugated-paper-carton-box"
     },
     {
         id: 5,
-        name: "Retail Packaging Box",
-        image: "/img/product5.webp",
+        name: "Brown Paper Printed Carton Box",
+        image: "/img/carton/2.png",
         description:
-            "Professional packaging designed for modern retail businesses.",
-        link: "/retail-packaging-box"
+            "Stylish kraft paper carton boxes featuring decorative floral cutouts and a convenient carry-handle design.",
+        link: "/brown-paper-printed-carton-box"
     },
     {
         id: 6,
-        name: "Kraft Packaging Box",
-        image: "/img/hero.png",
-
+        name: "Rectangular Plain Packaging Box",
+        image: "/img/plain/1.png",
         description:
-            "Natural kraft packaging with a clean and minimal appearance.",
-        link: "/kraft-packaging-box"
+            "Versatile rectangular cardboard boxes designed for everyday packaging, product storage and transportation.",
+        link: "/rectangular-plain-packaging-box"
     },
     {
         id: 7,
-        name: "Custom Packaging Box",
-        image: "/img/hero.png",
-
+        name: "Brown Plain Packaging Box",
+        image: "/img/plain/2.png",
         description:
-            "Explore packaging solutions for your specific business requirements.",
-        link: "/custom-packaging-box"
+            "Sturdy brown packaging boxes designed for dependable product protection, bulk storage and transportation.",
+        link: "/brown-plain-packaging-box"
+    },
+    {
+        id: 8,
+        name: "Fruit Packaging Printed Corrugated Box",
+        image: "/img/Corrugated/1.png",
+        description:
+            "Printed corrugated fruit boxes featuring vibrant graphics and convenient handles for fruit packaging and distribution.",
+        link: "/fruit-packaging-printed-corrugated-box"
+    },
+    {
+        id: 9,
+        name: "Plain Corrugated Box",
+        image: "/img/Corrugated/2.png",
+        description:
+            "Practical plain corrugated boxes in various sizes for retail, commercial and industrial packaging requirements.",
+        link: "/plain-corrugated-box"
+    },
+    {
+        id: 10,
+        name: "Customized Floral Printed Gift Box",
+        image: "/img/cus/1.png",
+        description:
+            "Elegant customized gift boxes featuring premium floral artwork and a refined finish for memorable product presentation.",
+        link: "/customized-floral-printed-gift-box"
     }
 ];
 
 const marqueeItems = [
-    "Manufacturer Since 2005",
-    "Quality Packaging Solutions",
-    "Reliable Manufacturing & Supply",
-    "Wide Distribution Network",
-    "Trusted Packaging Partner",
-    "Organized Warehousing"
+    "Custom Packaging Solutions",
+    "Premium Quality Printing",
+    "Printed & Plain Packaging Boxes",
+    "Durable Corrugated Boxes",
+    "Manufacturer & Supplier",
+    "Trusted Since 2005"
 ];
+
 
 const categories = [
     {
-        name: "Handkerchief Packaging",
-        image: "/img/hero.png",
-        link: "/handkerchief-packaging-box"
+        name: "Printed Packaging Box",
+        image: "/img/cat1.png",
+        link: "/"
     },
     {
-        name: "Brown Plain Boxes",
-        image: "/img/hero.png",
+        name: "Printed Carton Box",
+        image: "/img/cat2.png",
 
-        link: "/brown-plain-packaging-box"
+        link: "/"
     },
     {
-        name: "Printed Packaging Boxes",
-        image: "/img/hero.png",
+        name: "Plain Packaging Box",
+        image: "/img/cat3.png",
 
-        link: "/printed-packaging-box"
+        link: "/"
     },
     {
         name: "Corrugated Boxes",
-        image: "/img/hero.png",
+        image: "/img/cat4.png",
 
-        link: "/corrugated-box"
+        link: "/"
     },
     {
-        name: "Gift Packaging Boxes",
-        image: "/img/hero.png",
+        name: " Customized Gift Boxes",
+        image: "/img/cat5.png",
 
-        link: "/gift-packaging-box"
+        link: "/"
     },
-    {
-        name: "Retail Packaging",
-        image: "/img/hero.png",
-
-        link: "/retail-packaging"
-    },
-    {
-        name: "Custom Packaging",
-        image: "/img/hero.png",
-
-        link: "/custom-packaging"
-    },
-    {
-        name: "Kraft Packaging Boxes",
-        image: "/img/hero.png",
-
-        link: "/kraft-packaging-box"
-    },
-    {
-        name: "Industrial Packaging",
-        image: "/img/hero.png",
-
-        link: "/industrial-packaging"
-    },
-    {
-        name: "Product Packaging",
-        image: "/img/hero.png",
-
-        link: "/product-packaging"
-    }
+    
 ];
 
 
-
-
-
 const slides = [
-
     {
-        tag: "Trusted Manufacturer Since 2005",
-
-        heading: [
-            "Premium Packaging.",
-            "Lasting Impressions."
-        ],
-
-        description:
-            "Reliable packaging solutions crafted for your business needs.",
-
-        features: [
-            "Manufacturing Excellence Since 2005",
-            "Quality Packaging Solutions",
-            "Nationwide Distribution Network"
-        ],
-
-        image: "/img/hero.png",
-
-        alt: "Sunpack Industries Premium Packaging Boxes",
-
-        link: "/handkerchief-packaging-box",
-
-        button: "Explore Products"
+        id: 1,
+        image: "/img/banner1.png",
+        alt: "Sunpack Industries Premium Packaging Solutions"
     },
-
     {
-        tag: "Packaging That Makes a Difference",
-
-        heading: [
-            "Smart Packaging.",
-            "Stronger Protection."
-        ],
-
-        description:
-            "Dependable packaging boxes designed to protect and present your products.",
-
-        features: [
-            "Quality Packaging Materials",
-            "Carefully Assembled Products",
-            "Reliable Manufacturing & Supply"
-        ],
-
-        image: "/img/hero.png",
-
-        alt: "Sunpack Industries Brown Plain Packaging Boxes",
-
-        link: "/brown-plain-packaging-box",
-
-        button: "Discover Now"
+        id: 2,
+        image: "/img/banner1.png",
+        alt: "Sunpack Industries Quality Packaging Boxes"
     },
-
     {
-        tag: "Your Trusted Packaging Partner",
-
-        heading: [
-            "Built for Quality.",
-            "Made for Business."
-        ],
-
-        description:
-            "Professional packaging solutions for diverse business requirements across India.",
-
-        features: [
-            "Manufacturing & Supply Since 2005",
-            "Organized Warehousing",
-            "Wide Distribution Network"
-        ],
-
-        image: "/img/hero.png",
-
-        alt: "Sunpack Industries Packaging Solutions",
-
-        link: "/contact",
-
-        button: "Know More"
+        id: 3,
+        image: "/img/banner1.png",
+        alt: "Sunpack Industries Packaging Manufacturer and Supplier"
     }
-
 ];
 
 
@@ -243,11 +167,9 @@ const Home = () => {
             {/* hero start */}
             <section
                 className="hero"
-                aria-label="Sunpack Industries Featured Packaging Solutions"
+                aria-label="Sunpack Industries Featured Banners"
             >
-
                 <Swiper
-
                     modules={[
                         Autoplay,
                         Pagination,
@@ -259,7 +181,7 @@ const Home = () => {
 
                     loop={true}
 
-                    speed={900}
+                    speed={1000}
 
                     effect="fade"
 
@@ -268,7 +190,7 @@ const Home = () => {
                     }}
 
                     autoplay={{
-                        delay: 5500,
+                        delay: 5000,
                         disableOnInteraction: false,
                         pauseOnMouseEnter: true
                     }}
@@ -277,173 +199,34 @@ const Home = () => {
                         clickable: true
                     }}
 
-                    className="hero-slider"
+                    grabCursor={true}
 
+                    className="hero-slider"
                 >
 
                     {slides.map((slide, index) => (
 
-                        <SwiperSlide key={index}>
+                        <SwiperSlide key={slide.id}>
 
                             <div className="hero-slide">
 
-                                {/* Decorative Background */}
-
-                                <div className="hero-pattern"></div>
-
-                                <div className="hero-circle"></div>
-
-                                {/* Main Content */}
-
-                                <div className="container-xl hero-container">
-
-                                    <div className="row align-items-center gy-4">
-
-                                        {/* ================= LEFT CONTENT ================= */}
-
-                                        <div className="col-lg-6">
-
-                                            <div className="hero-content">
-
-                                                {/* Small Tag */}
-
-                                                <div className="hero-tag">
-
-                                                    <span className="hero-tag-line"></span>
-
-                                                    {slide.tag}
-
-                                                </div>
-
-                                                {/* Main Heading */}
-
-                                                {index === 0 ? (
-
-                                                    <h1 className="hero-heading">
-
-                                                        {slide.heading[0]}
-
-                                                        <span>
-                                                            {slide.heading[1]}
-                                                        </span>
-
-                                                    </h1>
-
-                                                ) : (
-
-                                                    <h2 className="hero-heading">
-
-                                                        {slide.heading[0]}
-
-                                                        <span>
-                                                            {slide.heading[1]}
-                                                        </span>
-
-                                                    </h2>
-
-                                                )}
-
-                                                {/* Description */}
-
-                                                <p className="hero-description">
-
-                                                    {slide.description}
-
-                                                </p>
-
-                                                {/* Features */}
-
-                                                <ul className="hero-features">
-
-                                                    {slide.features.map(
-                                                        (feature, featureIndex) => (
-
-                                                            <li key={featureIndex}>
-
-                                                                <span className="hero-check">
-
-                                                                    <i className="fa-solid fa-check"></i>
-
-                                                                </span>
-
-                                                                <span>{feature}</span>
-
-                                                            </li>
-
-                                                        )
-                                                    )}
-
-                                                </ul>
-
-                                                {/* Global Buttons */}
-
-                                                <div className="hero-btns">
-
-                                                    <Link
-                                                        to={slide.link}
-                                                        className="main-btn"
-                                                    >
-
-                                                        {slide.button}
-
-                                                        <i className="fa-solid fa-arrow-right"></i>
-
-                                                    </Link>
-
-                                                    <Link
-                                                        to="/contact"
-                                                        className="sec-btn"
-                                                    >
-
-                                                        Get a Quote
-
-                                                        <i className="fa-solid fa-arrow-up-right-from-square"></i>
-
-                                                    </Link>
-
-                                                </div>
-
-                                            </div>
-
-                                        </div>
-
-                                        {/* ================= RIGHT IMAGE ================= */}
-
-                                        <div className="col-lg-6">
-
-                                            <div className="hero-image">
-
-                                                <div className="hero-image-glow"></div>
-
-                                                <img
-
-                                                    src={slide.image}
-
-                                                    alt={slide.alt}
-
-                                                    className="img-fluid"
-
-                                                    loading={
-                                                        index === 0
-                                                            ? "eager"
-                                                            : "lazy"
-                                                    }
-
-                                                    fetchPriority={
-                                                        index === 0
-                                                            ? "high"
-                                                            : "auto"
-                                                    }
-
-                                                />
-
-                                            </div>
-
-                                        </div>
-
-                                    </div>
-
-                                </div>
+                                <img
+                                    src={slide.image}
+                                    alt={slide.alt}
+                                    className="hero-banner w-100 d-block"
+
+                                    loading={
+                                        index === 0
+                                            ? "eager"
+                                            : "lazy"
+                                    }
+
+                                    fetchPriority={
+                                        index === 0
+                                            ? "high"
+                                            : "auto"
+                                    }
+                                />
 
                             </div>
 
@@ -503,8 +286,8 @@ const Home = () => {
             </section>
             {/* marquee end */}
 
-            {/* prod-cate start */}
 
+            {/* prod-cate start */}
             <section className="product-category py-5">
 
                 <div className="container-xl">
@@ -518,7 +301,7 @@ const Home = () => {
                         </h2>
 
                         <Link
-                            to="/products"
+                            to="/"
                             className="main-btn dark"
                         >
                             View All Products
@@ -566,39 +349,159 @@ const Home = () => {
                 </div>
 
             </section>
-
             {/* prod-cat end */}
 
+
             {/* about-sec start */}
-            <div id="about" className=" py-lg-5 py-3">
-                <div class="about container py-lg-5 py-3">
-                    <div class="row">
-                        <div class="col-lg-6">
-                            <img src="/img/hero.png" className='img-fluid' />
-                        </div>
+           
 
-                        <div class="col-lg-6">
-                            <div class="content">
-                                <div class="heading">
-                                    Lorem ipsum dolor sit amet consectetur.
+            <section className="about-section py-5" id="about">
+
+                <div className="container-xl">
+
+                    <div className="row align-items-center gy-5 gx-lg-5">
+
+                        {/* ================= LEFT IMAGE ================= */}
+
+                        <div className="col-lg-6">
+
+                            <div className="about-image-wrap position-relative">
+
+                                {/* Decorative Background */}
+
+                                <div className="about-image-shape"></div>
+
+                                {/* Main Image */}
+
+                                <img
+                                    src="/img/about.png"
+                                    alt="Sunpack Industries packaging box manufacturing and warehousing"
+                                    className="about-image w-100 d-block"
+                                    loading="lazy"
+                                />
+
+                                {/* Establishment Card */}
+
+                                <div className="about-year">
+
+                                    <i className="fa-solid fa-industry"></i>
+
+                                    <span className="about-year-label">
+                                        ESTABLISHED IN
+                                    </span>
+
+                                    <h3>2005</h3>
+
+                                    <p className="mb-0">
+                                        Manufacturing Excellence
+                                    </p>
+
                                 </div>
-                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Placeat, nemo sed provident quibusdam laudantium deserunt hic a quas id commodi ipsam beatae nisi qui? Nulla cum exercitationem, delectus consequatur vero modi, deserunt dolor quo ad laborum, recusandae eius sapiente veritatis adipisci! Voluptatibus soluta voluptatem nostrum quae autem aliquid unde perspiciatis.</p>
 
-                                <p>
-                                    commodi ipsam beatae nisi qui? Nulla cum exercitationem, delectus consequatur vero modi, deserunt dolor quo ad laborum, recusandae eius sapiente veritatis adipisci! Voluptatibus soluta voluptatem nostrum quae autem aliquid unde perspiciatis.
-                                </p>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id ullam adipisci omnis, officia blanditiis possimus numquam nostrum iure! Qui, sequi.</p>
-                                <a href='#' className='main-btn'>Read More</a>
+                                {/* Decorative Label */}
+
+                                <div className="about-image-label">
+
+                                    <i className="fa-solid fa-circle-check"></i>
+
+                                    Manufacturer & Supplier
+
+                                </div>
+
                             </div>
+
                         </div>
-                    
+
+                        {/* ================= RIGHT CONTENT ================= */}
+
+                        <div className="col-lg-6">
+
+                            <div className="about-content">
+
+                                <div className="sub-tag d-inline-flex align-items-center gap-2 mb-3">
+
+                                    <span></span>
+
+                                    ABOUT SUNPACK INDUSTRIES
+
+                                </div>
+
+                                <h2 className="heading mb-4">
+
+                                    Packaging Excellence,
+                                    <br className="d-none d-xl-block" />
+
+                                    <span>Built on Trust.</span>
+
+                                </h2>
+
+                                <p className="about-description">
+
+                                    Established in 2005, <strong>Sunpack Industries</strong> is
+                                    a manufacturer and supplier of quality packaging
+                                    boxes in India, offering dependable packaging
+                                    solutions for diverse commercial, retail and
+                                    industrial requirements.
+
+                                </p>
+
+                                <p className="about-description">
+
+                                    Our product range includes printed packaging boxes,
+                                    printed carton boxes, plain packaging boxes,
+                                    corrugated boxes and customized packaging solutions.
+                                    We focus on delivering packaging that combines
+                                    functionality, product protection and professional
+                                    presentation.
+
+                                </p>
+
+                                <p className="about-description">
+
+                                    With careful manufacturing, organized warehousing
+                                    and a widespread distribution network, we strive
+                                    to meet the packaging requirements of businesses
+                                    across India.
+
+                                </p>
+
+
+                                {/* ================= BUTTON ================= */}
+
+                                <div className="d-flex align-items-center flex-wrap gap-4 pt-2">
+
+                                    <Link
+                                        to="/about"
+                                        className="main-btn dark"
+                                    >
+
+                                        More About Us
+
+                                        <i className="fa-solid fa-arrow-right"></i>
+
+                                    </Link>
+
+                                    <div className="about-trust">
+
+                                        <strong>Since 2005</strong>
+
+                                        <span>Built on Quality & Trust</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
 
                     </div>
 
                 </div>
 
-            </div>
+            </section>
             {/* about-sec end */}
+            
 
             {/* product-sec start */}
             <section className="popular-products py-5">
@@ -675,12 +578,12 @@ const Home = () => {
                             },
 
                             1200: {
-                                slidesPerView: 4.2,
+                                slidesPerView: 4,
                                 spaceBetween: 22
                             },
 
                             1400: {
-                                slidesPerView: 5,
+                                slidesPerView: 4.2,
                                 spaceBetween: 24
                             }
                         }}
@@ -700,7 +603,7 @@ const Home = () => {
 
                                         <Link
                                             to={item.link}
-                                            className="d-block w-100 h-100"
+                                            className="d-block w-100 "
                                         >
 
                                             <img
@@ -769,6 +672,7 @@ const Home = () => {
 
             </section>
             {/* product-sec end */}
+
         </>
     )
 }
