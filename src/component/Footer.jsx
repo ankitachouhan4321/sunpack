@@ -10,7 +10,9 @@ const quickLinks = [
 ];
 
 const phoneNumber = "+91-9311662622";
-const emailAddress = "abc@gmail.com";
+const phoneNumber2 = "+91-9911200063";
+
+const emailAddress = "sunpackindustries@gmail.com";
 const workingHours = "10:am to 06:pm";
 
 const productLinks = [
@@ -243,7 +245,11 @@ const Footer = () => {
 
                                     <a href={`tel:${phoneNumber}`}>
                                         {phoneNumber}
-                                    </a>
+                                    </a> /
+
+                                        <a href={`tel:${phoneNumber2}`}>
+                                            {phoneNumber2}
+                                        </a>
 
                                 </div>
 

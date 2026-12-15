@@ -190,22 +190,7 @@ import "swiper/css/pagination";
 import "swiper/css/effect-fade";
 
 const products = [
-    {
-        id: 1,
-        name: "Customized Tube Light Packaging Box",
-        image: "/img/Printed/1.png",
-        description:
-            "Custom printed packaging boxes designed for secure storage and attractive presentation of tube lights and LED battens.",
-        link: "/customized-tube-light-packaging-box"
-    },
-    {
-        id: 2,
-        name: "Handkerchief Packaging Box",
-        image: "/img/Printed/2.png",
-        description:
-            "Premium window-style packaging boxes designed to showcase handkerchiefs with an elegant retail presentation.",
-        link: "/handkerchief-packaging-box"
-    },
+  
     {
         id: 3,
         name: "Fruit Valley Packaging Box",
