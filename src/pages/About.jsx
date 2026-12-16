@@ -2,6 +2,8 @@ import React from 'react'
 import { Link } from 'react-router-dom';
 import Breadcrumb from '../component/Breadcrumb';
 import Stats from '../component/Stats';
+import { Helmet } from "react-helmet-async";
+
 
 
 
@@ -20,10 +22,57 @@ const data = [
     },
 ];
 
+const manfeatures = [
+    {
+        icon: "fa-industry",
+        title: "Manufacturing Expertise"
+    },
+    {
+        icon: "fa-layer-group",
+        title: "Quality Raw Materials"
+    },
+    {
+        icon: "fa-boxes-stacked",
+        title: "Customized Production"
+    },
+    {
+        icon: "fa-shield-halved",
+        title: "Quality & Finishing"
+    }
+];
+
+const process = [
+    {
+        icon: "fa-layer-group",
+        title: "Material Selection",
+        description:
+            "Suitable packaging materials selected according to product requirements."
+    },
+    {
+        icon: "fa-print",
+        title: "Printing & Production",
+        description:
+            "Box production and printing focused on functionality and presentation."
+    },
+    {
+        icon: "fa-box-open",
+        title: "Finishing & Assembly",
+        description:
+            "Careful assembly and finishing for dependable packaging products."
+    },
+    {
+        icon: "fa-truck-fast",
+        title: "Storage & Dispatch",
+        description:
+            "Organized warehousing and distribution across different regions of India."
+    }
+];
 
 const About = () => {
     return (
         <>
+
+            <Helmet title="About Us - Sunpack Industries | Packaging Box Manufacturer & Supplier "></Helmet>
 
             <Breadcrumb title='About Us' />
 
