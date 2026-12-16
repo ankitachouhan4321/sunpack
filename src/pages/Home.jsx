@@ -26,7 +26,7 @@ const galleryColumns = [
     [
         {
             id: 3,
-            name: "Handkerchief Packaging Box",
+            name: "Tall Corrugated Packaging Box",
             image: "/img/gal3.png",
             size: "gallery-large",
             color: "gallery-pink"
@@ -194,7 +194,7 @@ const products = [
     {
         id: 3,
         name: "Fruit Valley Packaging Box",
-        image: "/img/Printed/3.png",
+        image: "/img/Printed-Packaging/1.png",
         description:
             "Attractive printed fruit packaging boxes designed for convenient handling, storage and fresh fruit presentation.",
         link: "/fruit-valley-packaging-box"
@@ -202,7 +202,7 @@ const products = [
     {
         id: 4,
         name: "Corrugated Paper Carton Box",
-        image: "/img/carton/1.png",
+        image: "/img/Printed-Carton/1.png",
         description:
             "Durable corrugated carton boxes with internal partitions for organized storage and protection of individual products.",
         link: "/corrugated-paper-carton-box"
@@ -210,7 +210,7 @@ const products = [
     {
         id: 5,
         name: "Brown Paper Printed Carton Box",
-        image: "/img/carton/2.png",
+        image: "/img/Printed-Carton/2.png",
         description:
             "Stylish kraft paper carton boxes featuring decorative floral cutouts and a convenient carry-handle design.",
         link: "/brown-paper-printed-carton-box"
@@ -218,7 +218,7 @@ const products = [
     {
         id: 6,
         name: "Rectangular Plain Packaging Box",
-        image: "/img/plain/1.png",
+        image: "/img/Plain-Packaging/1.png",
         description:
             "Versatile rectangular cardboard boxes designed for everyday packaging, product storage and transportation.",
         link: "/rectangular-plain-packaging-box"
@@ -226,7 +226,7 @@ const products = [
     {
         id: 7,
         name: "Brown Plain Packaging Box",
-        image: "/img/plain/2.png",
+        image: "/img/Plain-Packaging/2.png",
         description:
             "Sturdy brown packaging boxes designed for dependable product protection, bulk storage and transportation.",
         link: "/brown-plain-packaging-box"
@@ -250,7 +250,7 @@ const products = [
     {
         id: 10,
         name: "Customized Floral Printed Gift Box",
-        image: "/img/cus/1.png",
+        image: "/img/Customized/1.png",
         description:
             "Elegant customized gift boxes featuring premium floral artwork and a refined finish for memorable product presentation.",
         link: "/customized-floral-printed-gift-box"
@@ -292,8 +292,15 @@ const categories = [
         link: "/"
     },
     {
-        name: " Customized Gift Boxes",
+        name: " Customized Boxes",
         image: "/img/cat5.png",
+
+        link: "/"
+    },
+
+    {
+        name: " Plain Carton Box",
+        image: "/img/cat6.png",
 
         link: "/"
     },
@@ -550,7 +557,7 @@ const Home = () => {
 
                     {/* Product Category Grid */}
 
-                    <div className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 gy-5 gx-3">
+                    <div className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-6 gy-5 gx-3">
 
                         {categories.map((item) => (
 
@@ -561,7 +568,7 @@ const Home = () => {
                                     className="category-item d-flex flex-column align-items-center text-center text-decoration-none"
                                 >
 
-                                    <div className="category-image rounded-circle overflow-hidden mb-4">
+                                    <div className="category-image rounded-circle overflow-hidden mb-2">
 
                                         <img
                                             src={item.image}

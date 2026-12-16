@@ -76,6 +76,9 @@
 --sp-whatsapp-shadow: rgba(18, 140, 78, 0.35);
 }
 
+body, html{
+  overflow-x: hidden;
+}
 
 a{
   text-decoration: none !important;
@@ -533,8 +536,6 @@ text-transform: uppercase;
 
 .header .navbar-toggler {
   padding: 10px;
-
-  background: var(--sp-card-2);
   color: var(--sp-white);
 
   border-radius: 4px;
@@ -876,236 +877,262 @@ text-transform: uppercase;
 
 /* ================= MEGA DROPDOWN ================= */
 
-.header .mega-dropdown {
-  position: static;
+/* ==========================================
+   SUNPACK INDUSTRIES - SIMPLE DROPDOWN
+========================================== */
+
+.header .sp-product-dropdown {
+    position: relative;
 }
 
-.header .mega-menu {
-  display: none;
-  position: absolute;
+/* Dropdown Toggle */
 
-  top: 100%;
-  left: 50%;
-
-  width: min(850px, calc(100vw - 40px));
-  transform: translateX(-50%);
-
-  padding: 0;
-  margin: 0;
-
-  background: var(--sp-bg-dark);
-  color: var(--sp-white);
-
-  border: 1px solid var(--sp-border);
-  border-top: 3px solid var(--sp-accent);
-  border-radius: 0 0 10px 10px;
-
-  box-shadow: var(--sp-shadow-lg);
-  overflow: hidden;
-  z-index: 1050;
+.header .products-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
 }
 
-.header .mega-menu.show {
-  display: block;
-  animation: dropdownFade 0.25s ease;
+.header .products-toggle i {
+    font-size: 10px;
+    transition: transform 0.3s ease;
 }
 
-/* ================= MEGA MENU HEADING ================= */
-
-.mega-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-
-  padding: 25px 30px;
-
-  background: var(--sp-gradient);
-  border-bottom: 1px solid var(--sp-border);
+.header .products-toggle.opened i {
+    transform: rotate(180deg);
 }
 
-.mega-subtitle {
-  display: block;
-  color: var(--sp-muted);
+/* Dropdown Menu */
 
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  margin-bottom: 8px;
+.header .sp-product-menu {
+    display: none;
+    position: absolute;
+    top: 145%;
+    left: 0;
+
+    width: 270px;
+    min-width: 0;
+    max-width: calc(100vw - 30px);
+
+    padding: 0;
+    margin: 0;
+
+    background: var(--white, #ffffff);
+    /* border: 1px solid var(--sp-border, #e1e5ed); */
+    border-radius: 0 0 5px 5px;
+
+    box-shadow: 0 8px 25px rgba(23, 35, 67, 0.15);
+    list-style: none;
+    box-sizing: border-box;
+    overflow: hidden;
+    z-index: 1050;
+    border-radius: 5px;
 }
 
-.mega-heading h4 {
-  color: var(--sp-white);
-  font-size: 24px;
-  font-weight: 700;
-  margin-bottom: 6px;
+/* Show Dropdown */
+
+.header .sp-product-menu.show {
+    display: block;
+    animation: spDropdownFade 0.25s ease;
 }
 
-.mega-heading p {
-  color: var(--sp-text);
-  font-size: 13px;
-  line-height: 1.7;
-  margin: 0;
+/* Dropdown List */
+
+.header .sp-product-menu li {
+    width: 100%;
+    padding: 0;
+    margin: 0;
 }
 
-/* Mega Heading Icon */
-
-.mega-heading-icon {
-  width: 65px;
-  height: 65px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  flex-shrink: 0;
-
-  background: var(--sp-card-2);
-  color: var(--sp-white);
-
-  border: 1px solid var(--sp-border);
-  border-radius: 8px;
-
-  font-size: 28px;
+.header .sp-product-menu li:not(:last-child) {
+    border-bottom: 1px solid #edf0f4;
 }
 
-/* ================= MEGA MENU INNER ================= */
+/* Dropdown Links */
 
-.mega-menu-inner {
-  padding: 25px;
-  max-height: 65vh;
-  overflow-y: auto;
+.header .sp-product-menu .dropdown-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    width: 100%;
+    padding: 13px 18px;
+
+    color: black;
+    background: transparent;
+
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+
+    text-decoration: none;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+
+    transition: all 0.3s ease;
 }
 
-.mega-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+/* Dropdown Arrow */
+
+.header .sp-product-menu .dropdown-item i {
+    font-size: 9px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
 }
 
-/* ================= PRODUCT LINKS ================= */
+/* Hover and Active */
 
-.mega-item {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-
-  padding: 15px;
-
-  background: var(--sp-card-dark);
-  color: var(--sp-white);
-
-  border: 1px solid var(--sp-border);
-  border-radius: 6px;
-
-  text-decoration: none;
-  transition: var(--sp-transition);
+.header .sp-product-menu .dropdown-item:hover,
+.header .sp-product-menu .dropdown-item.active {
+transition: 0.5s;
+  color: var(--sp-gold);
 }
 
-/* Product Icon */
-
-.mega-item-icon {
-  width: 42px;
-  height: 42px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  flex-shrink: 0;
-
-  color: var(--sp-white);
-  background: var(--sp-primary);
-
-  border-radius: 5px;
-  font-size: 18px;
-
-  transition: var(--sp-transition);
+.header .sp-product-menu .dropdown-item:hover i {
+    transform: translateX(3px);
 }
 
-/* Product Name */
-
-.mega-item-name {
-  flex: 1;
-  font-size: 13px;
-  font-weight: 500;
-  line-height: 1.5;
+.header .sp-product-menu .dropdown-item:focus-visible {
+    outline: 2px solid var(--primary, #2d4195);
+    outline-offset: -2px;
 }
 
-/* Product Arrow */
+/* Dropdown Animation */
 
-.mega-arrow {
-  color: var(--sp-muted);
-  font-size: 11px;
-  transition: var(--sp-transition);
+@keyframes spDropdownFade {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
-/* ================= PRODUCT HOVER ================= */
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
 
-.mega-item:hover,
-.mega-item.active {
-  background: var(--sp-primary);
-  color: var(--sp-white);
-  border-color: var(--sp-accent);
+@media (max-width: 991.98px) {
+
+    .header .sp-product-dropdown {
+        width: 100%;
+    }
+
+    .header .products-toggle {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .header .sp-product-menu {
+        position: static;
+        width: 100%;
+        max-width: 100%;
+        margin: 6px 0;
+        box-shadow: none;
+
+        border-radius: 3px;
+        border: 1px solid var(--sp-border, #e1e5ed);
+        border-left: 3px solid var(--secondary, #e5bb80);
+    }
+
+    .header .sp-product-menu .dropdown-item {
+        padding: 12px 15px;
+        font-size: 13px;
+    }
 }
 
-.mega-item:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--sp-shadow-md);
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .header .sp-product-menu.show {
+        animation: none;
+    }
+
+    .header .products-toggle i,
+    .header .sp-product-menu .dropdown-item,
+    .header .sp-product-menu .dropdown-item i {
+        transition: none;
+    }
 }
 
-.mega-item:hover .mega-item-icon,
-.mega-item.active .mega-item-icon {
-  background: var(--sp-white);
-  color: var(--sp-primary);
-}
+/* ==========================================
+   SIMPLE DROPDOWN END
+========================================== */
 
-.mega-item:hover .mega-arrow,
-.mega-item.active .mega-arrow {
-  color: var(--sp-white);
-}
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
 
-.mega-item:hover .mega-arrow {
-  transform: translate(2px, -2px);
-}
+@media (max-width: 991.98px) {
 
-/* ================= SCROLLBAR ================= */
+    .header .sp-product-dropdown {
+        width: 100%;
+    }
 
-.mega-menu-inner::-webkit-scrollbar {
-  width: 5px;
-}
+    .header .sp-dropdown-toggle {
+        width: 100%;
+        justify-content: space-between;
+    }
 
-.mega-menu-inner::-webkit-scrollbar-track {
-  background: var(--sp-bg-dark);
-}
+    .header .sp-dropdown-menu {
+        position: static;
 
-.mega-menu-inner::-webkit-scrollbar-thumb {
-  background: var(--sp-accent);
-  border-radius: 10px;
-}
+        width: 100%;
+        max-width: 100%;
 
-/* ================= DROPDOWN ANIMATION ================= */
+        margin: 5px 0;
 
-@keyframes dropdownFade {
+        border: 1px solid var(--sp-border, #e1e5ed);
+        border-left: 3px solid var(--secondary, #e5bb80);
 
-  from {
-    opacity: 0;
-    margin-top: 8px;
-  }
+        border-radius: 3px;
+        box-shadow: none;
+    }
 
-  to {
-    opacity: 1;
-    margin-top: 0;
-  }
+    .header .sp-dropdown-link {
+        padding: 12px 15px;
+        font-size: 13px;
+    }
 
 }
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .header .sp-dropdown-menu.show {
+        animation: none;
+    }
+
+    .header .sp-dropdown-toggle i,
+    .header .sp-dropdown-link,
+    .header .sp-dropdown-link i {
+        transition: none;
+    }
+
+}
+
+/* ==========================================
+   SUNPACK SIMPLE DROPDOWN END
+========================================== */
+
 
 /* ================= MOBILE TOGGLE ================= */
 
 .header .navbar-toggler {
   padding: 9px;
 
-  background: var(--sp-card-2);
   color: var(--sp-white);
 
   border: 1px solid var(--sp-border);
@@ -1115,7 +1142,7 @@ text-transform: uppercase;
 }
 
 .header .navbar-toggler:hover {
-  background: var(--sp-secondary);
+  background: transparent;
 }
 
 .menu-icon {
@@ -1795,11 +1822,11 @@ text-transform: uppercase;
 
 @media (max-width: 575px) {
   .product-category .category-image {
-    width: 120px;
+    width: 100px;
   }
 
   .product-category .category-name {
-    font-size: 16px;
+    font-size: 14px;
   }
 }
 
@@ -2387,10 +2414,6 @@ text-transform: uppercase;
     margin-bottom: 25px !important;
   }
 
-  .product-heading {
-    font-size: 34px;
-  }
-
   .product-intro {
     font-size: 13px;
   }
@@ -2833,6 +2856,15 @@ text-transform: uppercase;
   line-height: 1.7;
 }
 
+.footer-info p a{
+  color: var(--sp-muted);
+
+  font-size: 13px;
+  line-height: 1.7;
+}
+.footer-info p:hover a{
+  color:white;
+}
 /* ================= FOOTER BOTTOM ================= */
 
 .footer-bottom {
@@ -4931,3 +4963,534 @@ background: #d2a8772e;
 /* ==========================================
    CONTACT PAGE END
 ========================================== */
+
+
+
+/* ======================================
+   SUNPACK INDUSTRIES
+   PRODUCT CATEGORY PAGE
+====================================== */
+
+.category-page {
+  padding: 28px 0 70px;
+  background: var(--white, #ffffff);
+  color: var(--sp-text-dark, #252c3d);
+}
+
+/* ======================================
+   SEARCH BAR
+====================================== */
+
+.product-search-wrapper {
+  max-width: 630px;
+  margin: 0 auto 60px;
+}
+
+.product-search-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #80808040;
+  border-radius: 4px;
+  height: 52px;
+  padding: 0 18px;
+  background: var(--white, #ffffff);
+  transition: all 0.3s ease;
+}
+
+.product-search-box:focus-within {
+  border-color: var(--primary, #2d4195);
+  box-shadow: 0 0 0 3px rgba(45, 65, 149, 0.07);
+}
+
+.product-search-box svg,
+.product-search-box i {
+  flex-shrink: 0;
+  color: var(--primary, #2d4195);
+}
+
+.product-search-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  color: var(--sp-text-dark, #252c3d);
+  font-size: 14px;
+}
+
+.product-search-box input::placeholder {
+  color: var(--sp-text-muted, #777e8c);
+}
+
+/* ======================================
+   PRODUCT SECTION
+====================================== */
+
+.category-products-list {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.product-card-section {
+  width: 100%;
+  padding-bottom: 45px;
+  border-bottom: 1px solid var(--sp-border, #dce2eb);
+}
+
+.product-card-section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* ======================================
+   MAIN PRODUCT IMAGE
+====================================== */
+
+.product-main-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border: 1px solid var(--sp-border, #dce2eb);
+  background: var(--sp-bg-light, #f5f7fc);
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.product-main-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 25px;
+  transition: transform 0.4s ease;
+}
+
+.product-main-image:hover img {
+  transform: scale(1.04);
+}
+
+/* ======================================
+   PRODUCT THUMBNAILS
+====================================== */
+
+.product-thumbnails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.product-thumbnail {
+  width: 75px;
+  height: 75px;
+  padding: 6px;
+  background: var(--white, #ffffff);
+  border: 1px solid var(--sp-border, #dce2eb);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.product-thumbnail:hover {
+  border-color: var(--primary, #2d4195);
+}
+
+.product-thumbnail.active {
+  border-color: var(--primary, #2d4195);
+  background: #fcf7ef;
+  box-shadow: inset 0 0 0 1px var(--primary, #2d4195);
+}
+
+.product-thumbnail:focus-visible {
+  outline: 2px solid var(--primary, #2d4195);
+  outline-offset: 2px;
+}
+
+.product-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ======================================
+   PRODUCT DETAILS
+====================================== */
+
+.product-info {
+  width: 100%;
+}
+
+.product-category-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--primary, #2d4195);
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  margin-bottom: 12px;
+  width: fit-content;
+}
+
+.product-category-label::before {
+  content: "";
+  display: inline-block;
+  flex-shrink: 0;
+  width: 28px;
+  height: 3px;
+  background: var(--sp-gold, #e5bb80);
+  -webkit-mask: none;
+  mask: none;
+}
+
+.product-title {
+  color: var(--sp-heading, #172343);
+  font-size: clamp(23px, 2.5vw, 30px);
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 12px;
+}
+
+.product-model {
+  color: var(--sp-text-muted, #777e8c);
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.product-short-description {
+  color: var(--sp-text-muted, #626b7c);
+  font-size: 15px;
+  line-height: 1.8;
+  font-weight: 400;
+  margin: 12px 0 24px;
+}
+
+/* ======================================
+   SPECIFICATION HEADING
+====================================== */
+
+.specification-heading {
+  position: relative;
+  color: var(--sp-heading, #172343);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  padding-left: 13px;
+}
+
+.specification-heading::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  bottom: 2px;
+  width: 4px;
+  background: var(--sp-gold, #e5bb80);
+}
+
+/* ======================================
+   SPECIFICATION TABLE
+====================================== */
+
+.specifications-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--sp-border, #dce2eb);
+  border-radius: 4px;
+}
+
+.product-specifications {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.product-specifications th,
+.product-specifications td {
+  border: 1px solid #80808040;
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.product-specifications th {
+  /* background: #f8ecda; */
+  color: var(--sp-heading, #172343);
+  font-weight: 600;
+  width: 20%;
+}
+
+.product-specifications td {
+  color: var(--sp-text-muted, #626b7c);
+  width: 25%;
+  background: var(--white, #ffffff);
+  overflow-wrap: anywhere;
+}
+
+.product-specifications tr:hover td {
+  background: var(--sp-bg-light, #f5f7fc);
+}
+
+
+.product-specifications .empty-spec {
+  color: transparent;
+}
+
+/* ======================================
+   READ MORE BUTTON
+====================================== */
+
+.product-read-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 18px;
+
+  border: 1px solid var(--primary, #2d4195);
+  border-radius: 4px;
+  background: var(--primary, #2d4195);
+  color: var(--white, #ffffff);
+
+  padding: 13px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.product-read-more:hover {
+  background: var(--primary-hover, #203274);
+  border-color: var(--primary-hover, #203274);
+  color: var(--white, #ffffff);
+}
+
+.product-read-more span {
+  font-size: 17px;
+  line-height: 12px;
+}
+
+/* Expanded Product Content */
+
+.product-extra-content {
+  margin-top: 18px;
+  color: var(--sp-text-muted, #626b7c);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.product-extra-content p {
+  margin-bottom: 12px;
+}
+
+/* ======================================
+   PRODUCT ENQUIRY BUTTON
+   EXISTING SUNPACK MAIN BUTTON
+====================================== */
+
+.product-card-section .main-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 22px;
+  font-size: 13px;
+  gap: 12px;
+  white-space: nowrap;
+  margin-top: 20px;
+}
+
+/* ======================================
+   NO SEARCH RESULTS
+====================================== */
+
+.product-not-found {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--sp-bg-light, #f5f7fc);
+  border: 1px solid var(--sp-border, #dce2eb);
+  border-radius: 5px;
+}
+
+.product-not-found h3 {
+  color: var(--sp-heading, #172343);
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.product-not-found p {
+  color: var(--sp-text-muted, #626b7c);
+  font-size: 15px;
+  margin-bottom: 22px;
+}
+
+.product-not-found button {
+  border: 1px solid var(--primary, #2d4195);
+  border-radius: 4px;
+  background: var(--primary, #2d4195);
+  color: var(--white, #ffffff);
+  padding: 12px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.product-not-found button:hover {
+  background: var(--primary-hover, #203274);
+  border-color: var(--primary-hover, #203274);
+}
+
+/* ======================================
+   KEYBOARD FOCUS
+====================================== */
+
+.product-read-more:focus-visible,
+.product-not-found button:focus-visible {
+  outline: 2px solid var(--primary, #2d4195);
+  outline-offset: 3px;
+}
+
+/* ======================================
+   TABLET RESPONSIVE
+====================================== */
+
+@media (max-width: 991.98px) {
+  .category-page {
+    padding: 28px 0 55px;
+  }
+
+  .product-search-wrapper {
+    margin-bottom: 45px;
+  }
+
+  .category-products-list {
+    gap: 45px;
+  }
+
+  .product-title {
+    font-size: 25px;
+  }
+
+  .product-thumbnails {
+    margin-bottom: 20px;
+  }
+}
+
+/* ======================================
+   MOBILE RESPONSIVE
+====================================== */
+
+@media (max-width: 575.98px) {
+  .category-page {
+    padding: 0px 0 40px;
+  }
+
+  .product-search-wrapper {
+    margin-bottom: 35px;
+  }
+
+  .product-search-box {
+    height: 46px;
+    padding: 0 12px;
+    gap: 10px;
+  }
+
+  .category-products-list {
+    gap: 35px;
+  }
+
+  .product-card-section {
+    padding-bottom: 30px;
+  }
+
+  .product-main-image img {
+    padding: 15px;
+  }
+
+  .product-thumbnail {
+    width: 62px;
+    height: 62px;
+  }
+
+  .product-category-label {
+    font-size: 11px;
+    letter-spacing: 0.8px;
+  }
+
+  .product-title {
+         font-size: 22px;
+        font-weight: 500;
+  }
+
+  .product-model {
+    margin-bottom: 20px;
+  }
+
+  .product-short-description {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+
+  .specification-heading {
+    font-size: 16px;
+  }
+
+  .product-specifications {
+    font-size: 12px;
+    min-width: 480px;
+  }
+
+  .product-specifications th,
+  .product-specifications td {
+    padding: 9px 8px;
+  }
+
+  .product-extra-content {
+    font-size: 14px;
+  }
+
+  .product-card-section .main-btn {
+    min-height: 44px;
+    font-size: 12px;
+  }
+
+  .product-not-found {
+    padding: 40px 15px;
+  }
+
+  .product-not-found h3 {
+    font-size: 20px;
+  }
+}
+
+/* ======================================
+   REDUCED MOTION
+====================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .product-main-image img,
+  .product-thumbnail,
+  .product-read-more,
+  .product-search-box,
+  .product-not-found button {
+    transition: none;
+  }
+
+  .product-main-image:hover img {
+    transform: none;
+  }
+}
+
+/* ======================================
+   SUNPACK PRODUCT CATEGORY PAGE END
+====================================== */

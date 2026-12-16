@@ -4,7 +4,7 @@ import Map from '../component/Map';
 
 
 
-const CONTACT_EMAIL = import.meta.env.VITE_CONTACT_EMAIL || "info.viraladsmedia@gmail.com";
+const CONTACT_EMAIL = import.meta.env.VITE_CONTACT_EMAIL || "sunpackindustries@gmail.com";
 const CONTACT_PHONE = import.meta.env.VITE_CONTACT_PHONE || "+91-9311662622";
 const CONTACT_PHONE2 = import.meta.env.VITE_CONTACT_PHONE || "+91-9911200063";
 const CONTACT_ADDRESS = import.meta.env.VITE_CONTACT_ADDRESS || "94, Matiala Indl. Area, near Aggarwal Dhaba, New Delhi, Delhi 110059";

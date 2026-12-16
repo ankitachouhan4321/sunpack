@@ -179,93 +179,79 @@ const Navbar = () => {
                                 </NavLink>
                             </li>
 
-                            {/* Products Mega Dropdown */}
+                        
+                            {/* Our Products Dropdown */}
 
-                            <li className="nav-item dropdown mega-dropdown">
+                            <li className="nav-item dropdown sp-product-dropdown">
 
                                 <button
                                     type="button"
                                     className={`nav-link products-toggle ${productsOpen ? "opened" : ""
-                                        } ${productActive ? "active" : ""
-                                        }`}
-                                    onClick={() => {
-                                        setProductsOpen((prev) => !prev);
-                                    }}
+                                        } ${productActive ? "active" : ""}`}
+                                    onClick={() => setProductsOpen((prev) => !prev)}
                                     aria-expanded={productsOpen}
                                     aria-controls="productsMenu"
                                 >
                                     Our Products
-
                                     <i className="fa-solid fa-chevron-down"></i>
                                 </button>
 
-                                <div
+                                <ul
                                     id="productsMenu"
-                                    className={`dropdown-menu mega-menu ${productsOpen ? "show" : ""
+                                    className={`dropdown-menu sp-product-menu ${productsOpen ? "show" : ""
                                         }`}
                                 >
 
-                                    {/* Dropdown Header */}
+                                    {[
+                                        {
+                                            name: "Printed Packaging Box",
+                                            link: "/printed-packaging-box"
+                                        },
+                                        {
+                                            name: "Printed Carton Box",
+                                            link: "/printed-carton-box"
+                                        },
+                                        {
+                                            name: "Plain Packaging Box",
+                                            link: "/plain-packaging-box"
+                                        },
+                                        {
+                                            name: "Plain Carton Box",
+                                            link: "/plain-carton-box"
+                                        },
+                                        {
+                                            name: "Corrugated Boxes",
+                                            link: "/corrugated-boxes"
+                                        },
+                                        {
+                                            name: "Customized Boxes",
+                                            link: "/customized-boxes"
+                                        }
+                                    ].map((item) => (
 
-                                    <div className="mega-heading">
+                                        <li key={item.link}>
 
-                                        <div>
-                                            <span className="mega-subtitle">
-                                                OUR PRODUCT RANGE
-                                            </span>
+                                            <NavLink
+                                                to={item.link}
+                                                className="dropdown-item"
+                                                onClick={(e) => {
+                                                    setProductsOpen(false);
+                                                    handleNavClick(e);
+                                                }}
+                                            >
+                                                {item.name}
 
-                                            <h4>Explore Packaging Solutions</h4>
+                                                <i className="fa-solid fa-chevron-right"></i>
+                                            </NavLink>
 
-                                            <p>
-                                                Dependable packaging for diverse
-                                                business requirements.
-                                            </p>
-                                        </div>
+                                        </li>
 
-                                        <div className="mega-heading-icon">
-                                            <i className="fa-solid fa-boxes-stacked"></i>
-                                        </div>
+                                    ))}
 
-                                    </div>
-
-                                    {/* Products Grid */}
-
-                                    <div className="mega-menu-inner">
-
-                                        <div className="mega-grid">
-
-                                            {products.map((item) => (
-
-                                                <NavLink
-                                                    key={item.link}
-                                                    to={item.link}
-                                                    className="mega-item"
-                                                    onClick={handleNavClick}
-                                                >
-
-                                                    <span className="mega-item-icon">
-                                                        <i
-                                                            className={`fa-solid ${item.icon}`}
-                                                        ></i>
-                                                    </span>
-
-                                                    <span className="mega-item-name">
-                                                        {item.name}
-                                                    </span>
-
-                                                    <i className="fa-solid fa-arrow-up-right-from-square mega-arrow"></i>
-
-                                                </NavLink>
-
-                                            ))}
-
-                                        </div>
-
-                                    </div>
-
-                                </div>
+                                </ul>
 
                             </li>
+
 
                             {/* Contact */}
 
@@ -293,8 +279,6 @@ const Navbar = () => {
                                     </span> */}
                                     <i className="fa-solid fa-phone-volume fa-beat"></i>
                                     +91-9311662622
-
-                                   
 
                                 </Link>
 

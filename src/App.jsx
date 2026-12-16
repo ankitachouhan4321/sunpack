@@ -7,6 +7,15 @@ import Contact from './pages/Contact';
 
 import Navbar from './component/Navbar';
 import Footer from './component/Footer';
+import ScrollToHash from './component/ScrollToHash';
+
+import PrintedPackagingBox from './pages/PrintedPackagingBox';
+import PrintedCartonBox from './pages/PrintedCartonBox';
+import PlainPackagingBox from './pages/PlainPackagingBox';
+import PlainCartonBox from './pages/PlainCartonBox';
+import CorrugatedBoxes from './pages/CorrugatedBoxes';
+import CustomizedBoxes from './pages/CustomizedBoxes';
+
 
 import { useEffect } from "react";
 import AOS from "aos";
@@ -32,10 +41,20 @@ const App = () => {
     <>
 
       <Navbar/>
+      <ScrollToHash/>
+
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About/>} />
         <Route path="/contact" element={<Contact/>} />
+
+        <Route path="/printed-packaging-box" element={<PrintedPackagingBox/>} />
+        <Route path="/printed-carton-box" element={<PrintedCartonBox />} />
+        <Route path="/plain-packaging-box" element={<PlainPackagingBox />} />
+        <Route path="/plain-carton-box" element={<PlainCartonBox />} />
+        <Route path="/corrugated-boxes" element={<CorrugatedBoxes />} />
+        <Route path="/customized-boxes" element={<CustomizedBoxes />} />
+
 
       </Routes>
 
