@@ -176,6 +176,40 @@ const process = [
     }
 ];
 
+const testimonials = [
+    {
+        id: 1,
+        name: "Rajesh Sharma",
+        designation: "Packaging Distributor",
+        rating: 5,
+        review:
+            "Sunpack Industries offers a great range of corrugated and printed packaging boxes. Their packaging solutions are durable, practical, and suitable for our business requirements.",
+    },
+    {
+        id: 2,
+        name: "Amit Gupta",
+        designation: "FMCG Manufacturer",
+        rating: 5,
+        review:
+            "We appreciate the quality and finishing of their customized packaging boxes. The team understands our packaging requirements and provides suitable solutions.",
+    },
+    {
+        id: 3,
+        name: "Vikram Malhotra",
+        designation: "Wholesale Supplier",
+        rating: 5,
+        review:
+            "Their corrugated packaging boxes provide excellent strength and protection for product storage and transportation. A reliable choice for bulk packaging requirements.",
+    },
+    {
+        id: 4,
+        name: "Neha Agarwal",
+        designation: "Business Owner",
+        rating: 5,
+        review:
+            "Sunpack Industries provides professional packaging solutions with attractive printing, quality materials, and attention to detail. We are satisfied with their product range.",
+    },
+];
 
 import "swiper/css";
 import "swiper/css/free-mode";
@@ -190,22 +224,31 @@ import "swiper/css/pagination";
 import "swiper/css/effect-fade";
 
 const products = [
-  
+
     {
-        id: 3,
+        id: 2,
         name: "Fruit Valley Packaging Box",
         image: "/img/Printed-Packaging/1.png",
         description:
             "Attractive printed fruit packaging boxes designed for convenient handling, storage and fresh fruit presentation.",
-        link: "/fruit-valley-packaging-box"
+        link: "/printed-packaging-box"
     },
+    {
+        id: 3,
+        name: "Airtel Printed Packaging Box",
+        image: "/img/Printed-Packaging/2.png",
+        description:
+            "Durable printed packaging box designed for secure electronic product packaging, convenient handling and professional brand presentation.",
+        link: "/printed-packaging-box"
+    },
+
     {
         id: 4,
         name: "Corrugated Paper Carton Box",
         image: "/img/Printed-Carton/1.png",
         description:
             "Durable corrugated carton boxes with internal partitions for organized storage and protection of individual products.",
-        link: "/corrugated-paper-carton-box"
+        link: "/printed-carton-box"
     },
     {
         id: 5,
@@ -213,7 +256,7 @@ const products = [
         image: "/img/Printed-Carton/2.png",
         description:
             "Stylish kraft paper carton boxes featuring decorative floral cutouts and a convenient carry-handle design.",
-        link: "/brown-paper-printed-carton-box"
+        link: "/printed-carton-box"
     },
     {
         id: 6,
@@ -221,7 +264,7 @@ const products = [
         image: "/img/Plain-Packaging/1.png",
         description:
             "Versatile rectangular cardboard boxes designed for everyday packaging, product storage and transportation.",
-        link: "/rectangular-plain-packaging-box"
+        link: "/plain-packaging-box"
     },
     {
         id: 7,
@@ -229,7 +272,7 @@ const products = [
         image: "/img/Plain-Packaging/2.png",
         description:
             "Sturdy brown packaging boxes designed for dependable product protection, bulk storage and transportation.",
-        link: "/brown-plain-packaging-box"
+        link: "/plain-packaging-box"
     },
     {
         id: 8,
@@ -237,7 +280,7 @@ const products = [
         image: "/img/Corrugated/1.png",
         description:
             "Printed corrugated fruit boxes featuring vibrant graphics and convenient handles for fruit packaging and distribution.",
-        link: "/fruit-packaging-printed-corrugated-box"
+        link: "/corrugated-boxes"
     },
     {
         id: 9,
@@ -245,7 +288,7 @@ const products = [
         image: "/img/Corrugated/2.png",
         description:
             "Practical plain corrugated boxes in various sizes for retail, commercial and industrial packaging requirements.",
-        link: "/plain-corrugated-box"
+        link: "/corrugated-boxes"
     },
     {
         id: 10,
@@ -253,7 +296,7 @@ const products = [
         image: "/img/Customized/1.png",
         description:
             "Elegant customized gift boxes featuring premium floral artwork and a refined finish for memorable product presentation.",
-        link: "/customized-floral-printed-gift-box"
+        link: "/customized-boxes"
     }
 ];
 
@@ -271,40 +314,36 @@ const categories = [
     {
         name: "Printed Packaging Box",
         image: "/img/cat1.png",
-        link: "/"
+        link: "/printed-packaging-box"
     },
     {
         name: "Printed Carton Box",
         image: "/img/cat2.png",
-
-        link: "/"
+        link: "/printed-carton-box"
     },
     {
         name: "Plain Packaging Box",
         image: "/img/cat3.png",
-
-        link: "/"
+        link: "/plain-packaging-box"
+    },
+    {
+        name: " Plain Carton Box",
+        image: "/img/cat6.png",
+        link: "/plain-carton-box"
     },
     {
         name: "Corrugated Boxes",
         image: "/img/cat4.png",
-
-        link: "/"
+        link: "/corrugated-boxes"
     },
     {
         name: " Customized Boxes",
         image: "/img/cat5.png",
-
-        link: "/"
+        link: "/customized-boxes"
     },
 
-    {
-        name: " Plain Carton Box",
-        image: "/img/cat6.png",
 
-        link: "/"
-    },
-    
+
 ];
 
 
@@ -318,15 +357,15 @@ const slides = [
     },
     {
         id: 2,
-        image: "/img/banner1.png",
-        image2: "/img/banner1short.png",
+        image: "/img/banner2.png",
+        image2: "/img/banner2short.png",
 
         alt: "Sunpack Industries Quality Packaging Boxes"
     },
     {
         id: 3,
-        image: "/img/banner1.png",
-        image2: "/img/banner1short.png",
+        image: "/img/banner3.png",
+        image2: "/img/banner3short.png",
 
         alt: "Sunpack Industries Packaging Manufacturer and Supplier"
     }
@@ -545,13 +584,13 @@ const Home = () => {
                             Explore Our Packaging Categories
                         </h2>
 
-                        <Link
+                        {/* <Link
                             to="/"
                             className="main-btn dark"
                         >
                             View All Products
                             <i className="fa-solid fa-chevron-right"></i>
-                        </Link>
+                        </Link> */}
 
                     </div>
 
@@ -599,7 +638,7 @@ const Home = () => {
 
 
             {/* about-sec start */}
-    
+
             <section className="about-section py-5" id="about">
 
                 <div className="container-xl">
@@ -671,7 +710,7 @@ const Home = () => {
 
                                 </div>
 
-                                <h2 className="heading mb-4" data-aos="fade-right"> 
+                                <h2 className="heading mb-4" data-aos="fade-right">
 
                                     Packaging Excellence,
                                     <br className="d-none d-xl-block" />
@@ -759,7 +798,7 @@ const Home = () => {
 
                         <div className="col-lg-6">
                             <div class="sub-tag d-inline-flex align-items-center gap-2 mb-3 text-uppercase" data-aos="fade-right"><span></span>Our Manufacturing & Production</div>
-                           
+
 
                             <h2 className="heading mb-4" data-aos="fade-right">
                                 Precision in Production.
@@ -818,7 +857,7 @@ const Home = () => {
 
                             </div>
 
-                           
+
 
                         </div>
 
@@ -852,7 +891,7 @@ const Home = () => {
 
                                 {/* Establishment Card */}
 
-                         
+
 
                             </div>
 
@@ -1010,8 +1049,8 @@ const Home = () => {
 
                                         </Link>
 
-                                       
-                                        
+
+
 
                                     </div>
 
@@ -1029,27 +1068,27 @@ const Home = () => {
                                         <p className="product-description">
                                             {item.description}
                                         </p>
-
                                         <div className="product-bottom d-flex align-items-center justify-content-between gap-2">
+
+                                            <a
+                                                href={`https://wa.me/919311662622?text=${encodeURIComponent(
+                                                    `Hello Sunpack Industries, I am interested in ${item.name}. Please share the price and product details.`
+                                                )}`}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="product-enquiry"
+                                            >
+                                                <i className="fa-brands fa-whatsapp"></i>
+                                                Enquire Now
+                                            </a>
 
                                             <Link
                                                 to={item.link}
                                                 className="product-arrow"
-                                                aria-label={`Explore ${item.name}`}
+                                                aria-label={`View more about ${item.name}`}
                                             >
-
+                                                View More
                                                 <i className="fa-solid fa-arrow-right"></i>
-
-                                            </Link>
-                                            <Link
-                                                to={`/contact?product=${encodeURIComponent(item.name)}`}
-                                                className="product-enquiry"
-                                            >
-
-                                                <i className="fa-regular fa-envelope"></i>
-
-                                                Request a Quote
-
                                             </Link>
 
                                         </div>
@@ -1143,7 +1182,7 @@ const Home = () => {
             </section>
             {/* why-choose end */}
 
-{/* gallery start */}
+            {/* gallery start */}
             <section className="gallery-section py-5">
 
                 <div className="container px-3 px-lg-4">
@@ -1159,7 +1198,7 @@ const Home = () => {
                             Our Packaging Gallery
 
                         </div>
-                      
+
 
                         <h2 className="heading mb-3">
                             Packaging Crafted to Impress
@@ -1181,7 +1220,7 @@ const Home = () => {
                         {galleryColumns.map((column, columnIndex) => (
 
                             <div
-                                className="col-6 col-lg-3" 
+                                className="col-6 col-lg-3"
                                 key={columnIndex}
                             >
 
@@ -1230,12 +1269,125 @@ const Home = () => {
                 </div>
 
             </section>
-{/* gallery end */}
+            {/* gallery end */}
 
-            <FaqSection/>
+            <FaqSection />
+
+
+            {/* ================= TESTIMONIAL SECTION ================= */}
+            <section className="home-testimonial-section py-lg-5 py-4">
+                <div className="container py-lg-4">
+
+                    {/* Global Heading */}
+                    <div className="text-center mb-5">
+
+                        <div className="sub-tag d-inline-flex align-items-center gap-2 mb-3">
+
+                            <span></span>
+
+                            Customer Feedback
+
+                        </div>
+
+
+                        <h2 className="heading mb-3">
+                            What Our Customers Say
+                        </h2>
+
+
+                        <p className="home-testimonial-intro mx-auto mt-3 mb-0">
+                            We value the trust of our customers and focus on
+                            understanding their welding and industrial
+                            safety product requirements.
+                        </p>
+                    </div>
+
+                    {/* Testimonial Swiper */}
+                    <Swiper
+                        modules={[Pagination, Autoplay]}
+                        slidesPerView={1}
+                        spaceBetween={24}
+                        speed={700}
+                        grabCursor={true}
+                        autoplay={{
+                            delay: 4500,
+                            disableOnInteraction: false,
+                            pauseOnMouseEnter: true,
+                        }}
+                        pagination={{
+                            clickable: true,
+                            el: ".home-testimonial-pagination",
+                        }}
+                        breakpoints={{
+                            768: {
+                                slidesPerView: 2,
+                                spaceBetween: 20,
+                            },
+                            1200: {
+                                slidesPerView: 3,
+                                spaceBetween: 24,
+                            },
+                        }}
+                        className="home-testimonial-slider"
+                    >
+
+                        {testimonials.map((item) => (
+                            <SwiperSlide key={item.id}>
+
+                                <div className="home-testimonial-card h-100">
+
+                                    {/* Rating */}
+                                    <div className="home-testimonial-rating mb-3">
+                                        {Array.from({ length: item.rating }).map((_, index) => (
+                                            <i
+                                                key={index}
+                                                className="fa-solid fa-star"
+                                            ></i>
+                                        ))}
+                                    </div>
+
+                                    {/* Review */}
+                                    <p className="home-testimonial-review">
+                                        "{item.review}"
+                                    </p>
+
+                                    {/* Customer Information */}
+                                    <div className="home-testimonial-user d-flex align-items-center gap-3 mt-auto">
+
+                                        <div className="home-testimonial-avatar">
+                                            <i className="fa-regular fa-user"></i>
+                                        </div>
+
+                                        <div>
+                                            <h5 className="mb-1">
+                                                {item.name}
+                                            </h5>
+
+                                            <span>
+                                                {item.designation}
+                                            </span>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </SwiperSlide>
+                        ))}
+
+                    </Swiper>
+
+                    {/* Pagination */}
+                    <div className="home-testimonial-pagination"></div>
+
+                </div>
+            </section>
+            {/* ================= TESTIMONIAL SECTION END ================= */}
+
+        
 
             {/* map start */}
-            <Map/>
+            <Map />
             {/* map end */}
 
         </>

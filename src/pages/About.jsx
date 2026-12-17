@@ -194,11 +194,11 @@ const About = () => {
                                 <div className="d-flex align-items-center flex-wrap gap-4 pt-2" data-aos="fade-up">
 
                                     <Link
-                                        to="/about"
+                                        to="/contact"
                                         className="main-btn dark"
                                     >
 
-                                        More About Us
+                                        Contact Now
 
                                         <i className="fa-solid fa-arrow-right"></i>
 

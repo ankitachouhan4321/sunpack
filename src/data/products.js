@@ -26,10 +26,39 @@ export const products = [
     phone: "+919311662622",
   },
 
+  {
+    id: 2,
+    category: "printed-packaging-box",
+    categoryLabel: "Printed Packaging Box",
+    name: "Airtel Printed Packaging Box",
+
+    images: ["/img/Printed-Packaging/2.png"],
+
+    description:
+      "The Airtel Printed Packaging Box from Sunpack Industries is designed for the secure packaging, storage, and transportation of electronic devices and accessories. Featuring a brown cardboard body with attractive black branding, this rectangular box offers practical protection and professional product presentation. Its customized printed design makes it suitable for branded electronic product packaging.",
+
+    specifications: [
+      ["Product Type", "Printed Packaging Box"],
+      ["Material", "Kraft Cardboard"],
+      ["Color", "Brown"],
+      ["Printing Color", "Black"],
+      ["Shape", "Rectangular"],
+      ["Finish Type", "Matte"],
+      ["Printing Type", "Customized Brand Printing"],
+      ["Box Style", "Folding Packaging Box"],
+      ["Model No.", "AOT5121GX"],
+      ["Usage & Applications", "Electronic Product Packaging"],
+      ["Brand Name", "Sunpack Industries"],
+    ],
+
+    whatsapp: "+919311662622",
+    phone: "+919311662622",
+  },
+
   //   Printed Carton Box start
 
   {
-    id: 2,
+    id: 3,
     category: "printed-carton-box",
     categoryLabel: "Printed Carton Box",
     name: "Corrugated Paper Carton Box - Color: Brown",
@@ -56,7 +85,7 @@ export const products = [
   },
 
   {
-    id: 3,
+    id: 4,
     category: "printed-carton-box",
     categoryLabel: "Printed Carton Box",
     name: "Brown Paper Printed Carton Box - Printing Type: Matt Lamination",
@@ -84,7 +113,7 @@ export const products = [
   //   Plain Packaging Box start
 
   {
-    id: 4,
+    id: 5,
     category: "plain-packaging-box",
     categoryLabel: "Plain Packaging Box",
     name: "Rectangular Plain Packaging Box - Material: Paper",
@@ -109,7 +138,7 @@ export const products = [
   },
 
   {
-    id: 5,
+    id: 6,
     category: "plain-packaging-box",
     categoryLabel: "Plain Packaging Box",
     name: "Brown Plain Packaging Box - Finishing: Glossy Lamination",
@@ -137,7 +166,7 @@ export const products = [
   //   Plain Carton Box start
 
   {
-    id: 6,
+    id: 7,
     category: "plain-carton-box",
     categoryLabel: "Plain Carton Box",
     name: "Brown Rectangular Plain Carton Box",
@@ -165,7 +194,7 @@ export const products = [
   //   Corrugated Boxes start
 
   {
-    id: 7,
+    id: 8,
     category: "corrugated-boxes",
     categoryLabel: "Corrugated Boxes",
     name: "Fruit Packaging Printed Corrugated Box - Color: Brown",
@@ -192,12 +221,12 @@ export const products = [
   },
 
   {
-    id: 8,
+    id: 9,
     category: "corrugated-boxes",
     categoryLabel: "Corrugated Boxes",
     name: "Plain Corrugated Box - Color: Brown",
 
-    images: ["/img/Corrugated/2.png"],
+    images: ["/img/Corrugated/2.png", "/img/Corrugated/2.1.png", "/img/Corrugated/2.2.png" ],
 
     description:
       "The Plain Corrugated Box from Sunpack Industries is made from durable corrugated board for safe product packaging, storage, and transportation. Its rectangular shape, brown color, and matt lamination provide reliable protection and a neat finish. Available in customized styles, sizes, and shapes to meet diverse commercial and industrial packaging requirements.",
@@ -220,7 +249,7 @@ export const products = [
 
   // Customized Boxes start
   {
-    id: 9,
+    id: 10,
     category: "customized-boxes",
     categoryLabel: "Customized Boxes",
     name: "Customized Floral Printed Gift Box",

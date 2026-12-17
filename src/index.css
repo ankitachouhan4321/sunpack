@@ -990,7 +990,8 @@ text-transform: uppercase;
 .header .sp-product-menu .dropdown-item:hover,
 .header .sp-product-menu .dropdown-item.active {
 transition: 0.5s;
-  color: var(--sp-gold);
+
+  background-color: var(--sp-gallery-cream);
 }
 
 .header .sp-product-menu .dropdown-item:hover i {
@@ -3766,297 +3767,489 @@ a.developer-link:hover {
 
 /* ================= GALLERY END ================= */
 /* gallery end */
-
-/* ================= FIXED ICONS START ================= */
+/* =========================================
+   SUNPACK INDUSTRIES - FIXED ICONS
+========================================= */
 
 .fixed-icons {
-  position: fixed;
-  right: 20px;
-  bottom: 95px;
-  z-index: 1040;
+    position: fixed;
+    right: 20px;
+    bottom: 5%;
+    transform: translateY(-50%);
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px !important;
 }
 
-/* ================= COMMON ICON ================= */
+/* Social Media Group */
 
-.fixed-icon {
-  position: relative;
-
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-
-  width: 54px;
-  height: 54px;
-
-  border-radius: 12px;
-
-  color: var(--sp-white);
-  text-decoration: none;
-
-  box-shadow: var(--sp-shadow-md);
-
-  overflow: hidden;
-
-  transition:
-    width 0.35s ease,
-    background 0.3s ease,
-    box-shadow 0.3s ease;
+.fixed-icons .fixed-social-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(45, 65, 149, 0.25);
 }
 
-/* ================= ICON SYMBOL ================= */
+/* Common Icon Style */
 
-.fixed-symbol {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  width: 54px;
-  height: 54px;
-
-  flex-shrink: 0;
-  font-size: 21px;
+.fixed-icons .fixed-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    border: none;
+    border-radius: 12px;
+    text-decoration: none;
+    overflow: visible;
+    cursor: pointer;
 }
 
-/* ================= EXPANDABLE LABEL ================= */
+/* Icon Symbol */
 
-.fixed-label {
-  opacity: 0;
-  white-space: nowrap;
-
-  font-family: var(--font-body);
-  font-size: 13px;
-  font-weight: 600;
-
-  padding-left: 18px;
-
-  transition: opacity 0.2s ease;
+.fixed-icons .fixed-icon .fixed-symbol {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    min-width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: linear-gradient(
+        145deg,
+        var(--primary, #2d4195),
+        var(--secondary, #172343)
+    );
+    color: #ffffff;
+    font-size: 20px;
+    box-shadow: 0 5px 18px rgba(23, 35, 67, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: transform 0.3s ease, background 0.3s ease;
 }
 
-/* ================= WHATSAPP ================= */
-
-.whatsapp-icon {
-  background: var(--sp-whatsapp);
-  animation: whatsappPulse 2.5s infinite;
+.fixed-icons .fixed-symbol i {
+    color: #ffffff;
+    line-height: 1;
 }
 
-.whatsapp-icon .fixed-symbol {
-  font-size: 29px;
+/* Social Media Hover Colors */
+
+.fixed-icons .facebook-icon:hover .fixed-symbol {
+    background: #1877f2;
 }
 
-/* ================= CALL ================= */
-
-.call-icon {
-  background: var(--sp-gradient);
+.fixed-icons .instagram-icon:hover .fixed-symbol {
+    background: linear-gradient(
+        135deg,
+        #833ab4,
+        #e1306c,
+        #f77737
+    );
 }
 
-.call-icon:hover .fixed-symbol i {
-  animation: phoneRing 0.6s ease;
+.fixed-icons .linkedin-icon:hover .fixed-symbol {
+    background: #0077b5;
 }
 
-/* ================= HOVER EXPAND ================= */
-
-.fixed-icon:hover,
-.fixed-icon:focus-visible {
-  width: 186px;
-
-  color: var(--sp-white);
-
-  box-shadow: var(--sp-shadow-lg);
+.fixed-icons .youtube-icon:hover .fixed-symbol {
+    background: #ff0000;
 }
 
-.fixed-icon:hover .fixed-label,
-.fixed-icon:focus-visible .fixed-label {
-  opacity: 1;
+/* WhatsApp Icon */
+
+.fixed-icons .whatsapp-icon .fixed-symbol {
+    background: linear-gradient(145deg, #25d366, #128c7e);
+    font-size: 27px;
+    box-shadow: 0 5px 20px rgba(37, 211, 102, 0.3);
 }
 
-.whatsapp-icon:hover {
-  background: var(--sp-whatsapp-hover);
-  animation: none;
+.fixed-icons .whatsapp-icon:hover .fixed-symbol {
+    background: #128c7e;
 }
 
-/* ================= WHATSAPP PULSE ================= */
+/* Call Icon */
 
-@keyframes whatsappPulse {
-
-  0% {
-    box-shadow: 0 0 0 0 var(--sp-whatsapp-shadow);
-  }
-
-  70% {
-    box-shadow: 0 0 0 12px transparent;
-  }
-
-  100% {
-    box-shadow: 0 0 0 0 transparent;
-  }
-
+.fixed-icons .call-icon .fixed-symbol {
+    background: linear-gradient(
+        145deg,
+        var(--primary, #2d4195),
+        var(--secondary, #172343)
+    );
+    font-size: 21px;
 }
 
-/* ================= PHONE ANIMATION ================= */
-
-@keyframes phoneRing {
-
-  0%, 100% {
-    transform: rotate(0);
-  }
-
-  20%, 60% {
-    transform: rotate(-15deg);
-  }
-
-  40%, 80% {
-    transform: rotate(15deg);
-  }
-
+.fixed-icons .call-icon:hover .fixed-symbol {
+    background: var(--primary-hover, #203274);
 }
 
-/* ================= BACK TO TOP ================= */
+/* Floating Label */
+
+.fixed-icons .fixed-icon .fixed-label {
+    position: absolute;
+    right: calc(100% + 12px);
+    left: auto;
+    top: 50%;
+    width: max-content;
+    height: auto;
+    padding: 10px 16px;
+    border-radius: 7px;
+    background: var(--secondary, #172343);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translate(10px, -50%);
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(23, 35, 67, 0.2);
+}
+
+/* Label Arrow */
+
+.fixed-icons .fixed-label::after {
+    content: "";
+    position: absolute;
+    right: -5px;
+    top: 50%;
+    width: 10px;
+    height: 10px;
+    background: var(--secondary, #172343);
+    transform: translateY(-50%) rotate(45deg);
+}
+
+/* Hover Effect */
+
+.fixed-icons .fixed-icon:hover .fixed-label,
+.fixed-icons .fixed-icon:focus-visible .fixed-label {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(0, -50%);
+}
+
+.fixed-icons .fixed-icon:hover .fixed-symbol {
+    transform: translateY(-3px);
+}
+
+/* Call Animation */
+
+.fixed-icons .call-icon .fixed-symbol i {
+    animation: sunpack-call-ring 3s infinite;
+}
+
+@keyframes sunpack-call-ring {
+    0%, 60%, 100% {
+        transform: rotate(0deg);
+    }
+
+    65%, 75%, 85% {
+        transform: rotate(-15deg);
+    }
+
+    70%, 80%, 90% {
+        transform: rotate(15deg);
+    }
+}
+
+/* =========================================
+   BACK TO TOP WITH SCROLL PROGRESS
+========================================= */
 
 .back-top {
-  position: fixed;
-  right: 20px;
-  bottom: 22px;
-  z-index: 1040;
-
-  width: 54px;
-  height: 54px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  padding: 3px;
-  border: 0;
-  border-radius: 50%;
-
-  background: conic-gradient(
-    var(--sp-primary) var(--scroll-progress, 0%),
-    var(--sp-border-light) 0
-  );
-
-  box-shadow: var(--sp-shadow-md);
-
-  opacity: 0;
-  visibility: hidden;
-
-  transform: translateY(15px);
-  transition: var(--sp-transition);
-
-  cursor: pointer;
+    position: fixed;
+    bottom: 25px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    padding: 3px;
+    border: none;
+    border-radius: 50%;
+    background: conic-gradient(
+        var(--primary, #2d4195) var(--scroll-progress, 0%),
+        #dce2f2 0
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 9998;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(23, 35, 67, 0.2);
 }
-
-/* Back to top visible */
 
 .back-top.show {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
 }
 
-/* Inner Circle */
-
-.back-top-inner {
-  width: 100%;
-  height: 100%;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  background: var(--sp-white);
-  color: var(--sp-primary);
-
-  border-radius: 50%;
-  font-size: 20px;
-
-  transition: var(--sp-transition);
+.back-top .back-top-inner {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ffffff;
+    color: var(--primary, #2d4195);
+    font-size: 18px;
+    transition: all 0.3s ease;
 }
-
-/* Back to top hover */
 
 .back-top:hover .back-top-inner {
-  background: var(--sp-primary);
-  color: var(--sp-white);
+    background: var(--primary, #2d4195);
+    color: #ffffff;
 }
 
-.back-top:hover {
-  transform: translateY(-4px);
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px), (max-height: 650px) {
+
+    .fixed-icons {
+        right: 12px;
+        top: auto;
+        bottom: 80px;
+        transform: none;
+        gap: 9px !important;
+    }
+
+    .fixed-icons .fixed-social-group {
+        gap: 7px;
+        padding-bottom: 10px;
+    }
+
+    .fixed-icons .fixed-icon,
+    .fixed-icons .fixed-icon .fixed-symbol {
+        width: 38px;
+        min-width: 38px;
+        height: 38px;
+        border-radius: 9px;
+        font-size: 16px;
+    }
+
+    .fixed-icons .whatsapp-icon .fixed-symbol {
+        font-size: 23px;
+    }
+
+    .fixed-icons .call-icon .fixed-symbol {
+        font-size: 18px;
+    }
+
+    .fixed-icons .fixed-label {
+        display: none;
+    }
+
+    .back-top {
+        right: 12px;
+        bottom: 20px;
+        width: 38px;
+        height: 38px;
+    }
+
+    .back-top .back-top-inner {
+        font-size: 15px;
+    }
 }
 
-/* ================= ACCESSIBILITY ================= */
-
-.fixed-icon:focus-visible,
-.back-top:focus-visible {
-  outline: 2px solid var(--sp-gold);
-  outline-offset: 4px;
-}
-
-/* ================= MOBILE RESPONSIVE ================= */
-
-@media (max-width: 575px) {
-
-  .fixed-icons {
-    right: 12px;
-    bottom: 80px;
-    gap: 10px !important;
-  }
-
-  .fixed-icon,
-  .fixed-symbol {
-    width: 46px;
-    height: 46px;
-  }
-
-  .fixed-icon {
-    border-radius: 10px;
-  }
-
-  .fixed-symbol {
-    font-size: 18px;
-  }
-
-  .whatsapp-icon .fixed-symbol {
-    font-size: 25px;
-  }
-
-  .fixed-label {
-    display: none;
-  }
-
-  .fixed-icon:hover,
-  .fixed-icon:focus-visible {
-    width: 46px;
-  }
-
-  .back-top {
-    width: 46px;
-    height: 46px;
-
-    right: 12px;
-    bottom: 18px;
-  }
-
-  .back-top-inner {
-    font-size: 17px;
-  }
-
-}
-
-/* ================= REDUCED MOTION ================= */
+/* Reduced Motion */
 
 @media (prefers-reduced-motion: reduce) {
 
-  .fixed-icon,
-  .fixed-label,
-  .fixed-symbol i,
-  .back-top,
-  .back-top-inner {
-    animation: none !important;
-    transition: none !important;
-  }
+    .fixed-icons *,
+    .back-top,
+    .back-top * {
+        animation: none !important;
+        transition: none !important;
+    }
 
 }
 
+
+/* =========================================
+   SUNPACK - LEFT SIDE SOCIAL MEDIA ICONS
+========================================= */
+
+.fixed-social-left {
+    position: fixed;
+    left: 0;
+    bottom: 0%;
+    transform: translateY(-50%);
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+/* Individual Social Icon */
+
+.fixed-social-left .social-left-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 45px;
+    height: 45px;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 0 8px 8px 0;
+    overflow: hidden;
+    box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.12);
+    transition:
+        width 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.3s ease;
+}
+
+/* Social Icon Symbol */
+
+.fixed-social-left .social-left-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    min-width: 45px;
+    height: 45px;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.fixed-social-left .social-left-symbol i {
+    color: #ffffff;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+
+/* Social Media Original Brand Colors */
+
+.fixed-social-left .facebook-icon {
+    background: #1877f2;
+}
+
+.fixed-social-left .instagram-icon {
+    background: linear-gradient(
+        135deg,
+        #833ab4 0%,
+        #c13584 35%,
+        #e1306c 55%,
+        #fd1d1d 75%,
+        #fcb045 100%
+    );
+}
+
+.fixed-social-left .linkedin-icon {
+    background: #0a66c2;
+}
+
+.fixed-social-left .youtube-icon {
+    background: #ff0000;
+}
+
+/* Expandable Social Label */
+
+.fixed-social-left .social-left-label {
+    position: absolute;
+    left: 49px;
+    top: 50%;
+    transform: translate(-8px, -50%);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    white-space: nowrap;
+    color: #ffffff;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Hover Animation */
+
+.fixed-social-left .social-left-item:hover,
+.fixed-social-left .social-left-item:focus-visible {
+    width: 145px;
+    color: #ffffff;
+    box-shadow: 4px 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.fixed-social-left .social-left-item:hover .social-left-label,
+.fixed-social-left .social-left-item:focus-visible .social-left-label {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(0, -50%);
+}
+
+.fixed-social-left .social-left-item:hover .social-left-symbol i {
+    transform: scale(1.15);
+}
+
+/* Keyboard Accessibility */
+
+.fixed-social-left .social-left-item:focus-visible {
+    outline: 2px solid var(--primary, #2d4195);
+    outline-offset: 3px;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .fixed-social-left {
+        left: 0;
+        gap: 4px;
+    }
+
+    .fixed-social-left .social-left-item {
+        width: 35px;
+        height: 38px;
+        border-radius: 0 6px 6px 0;
+    }
+
+    .fixed-social-left .social-left-symbol {
+        width: 35px;
+        min-width: 35px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .fixed-social-left .social-left-item:hover,
+    .fixed-social-left .social-left-item:focus-visible {
+        width: 35px;
+    }
+
+    .fixed-social-left .social-left-label {
+        display: none;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .fixed-social-left *,
+    .fixed-social-left .social-left-item {
+        transition: none;
+        animation: none;
+    }
+}
 /* ================= FIXED ICONS END ================= */
 
 
@@ -4330,7 +4523,7 @@ a.developer-link:hover {
 .sp-stats-section {
   position: relative;
   padding: 10px 0;
-  background: #c7946a;
+  background: var(--primary);
   overflow: hidden;
   isolation: isolate;
 }
@@ -5052,7 +5245,7 @@ background: #d2a8772e;
   width: 100%;
   aspect-ratio: 1 / 1;
   border: 1px solid var(--sp-border, #dce2eb);
-  background: var(--sp-bg-light, #f5f7fc);
+  /* background: var(--sp-bg-light, #f5f7fc); */
   border-radius: 5px;
   display: flex;
   justify-content: center;
@@ -5494,3 +5687,155 @@ background: #d2a8772e;
 /* ======================================
    SUNPACK PRODUCT CATEGORY PAGE END
 ====================================== */
+
+
+/* testimonial start */
+
+.home-testimonial-section {
+  position: relative;
+  width: 100%;
+  background:#d2a8772e;
+}
+
+/* Heading Description */
+.home-testimonial-intro {
+  max-width: 650px;
+  color: #666;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Swiper */
+.home-testimonial-slider {
+  padding: 10px 2px 25px;
+}
+
+.home-testimonial-slider .swiper-slide {
+  height: auto;
+}
+
+/* Testimonial Card */
+.home-testimonial-card {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 25px;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.home-testimonial-card:hover {
+  border-color: #d5d5d5;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* Star Rating */
+.home-testimonial-rating {
+  display: flex;
+  gap: 4px;
+  color: #f4b400;
+  font-size: 13px;
+}
+
+/* Review Text */
+.home-testimonial-review {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+  flex-grow: 1;
+}
+
+/* Customer Information */
+.home-testimonial-user {
+  padding-top: 18px;
+  border-top: 1px solid #eeeeee;
+}
+
+/* Simple Avatar */
+.home-testimonial-avatar {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f2f3f5;
+  color: var(--color-secondary);
+  font-size: 20px;
+  border-radius: 50%;
+}
+
+.home-testimonial-user h5 {
+  color: var(--color-secondary);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.home-testimonial-user span {
+  color: #777;
+  font-size: 13px;
+}
+
+/* Swiper Pagination */
+.home-testimonial-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.home-testimonial-pagination .swiper-pagination-bullet {
+  width: 9px;
+  height: 9px;
+  background: var(--color-secondary);
+  opacity: 0.3;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.home-testimonial-pagination .swiper-pagination-bullet-active {
+  width: 25px;
+  border-radius: 20px;
+  background: var(--color-primary);
+  opacity: 1;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 991.98px) {
+  .home-testimonial-card {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .home-testimonial-intro {
+    font-size: 14px;
+  }
+
+  .home-testimonial-review {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .home-testimonial-card {
+    padding: 25px 18px;
+  }
+
+  .home-testimonial-avatar {
+    width: 42px;
+    height: 42px;
+    flex-basis: 42px;
+    font-size: 18px;
+  }
+}
+
+/* testimonial end */
+

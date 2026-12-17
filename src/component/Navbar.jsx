@@ -269,9 +269,8 @@ const Navbar = () => {
 
                             <li className="nav-item header-action">
 
-                                <Link
+                                <a
                                     className="header-btn"
-                                    to="/contact"
                                     href="tel:+919311662622"
                                 >
                                     {/* <span className="header-btn-icon">
@@ -280,7 +279,7 @@ const Navbar = () => {
                                     <i className="fa-solid fa-phone-volume fa-beat"></i>
                                     +91-9311662622
 
-                                </Link>
+                                </a>
 
                             </li>
 

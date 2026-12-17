@@ -10,6 +10,37 @@ const FixedIcons = () => {
     const whatsappMessage =
         "Hello Sunpack Industries, I would like to enquire about your packaging solutions.";
 
+    const socialLinks = [
+        {
+            id: 1,
+            name: "Facebook",
+            icon: "fa-brands fa-facebook-f",
+            link: "https://www.facebook.com/",
+            className: "facebook-icon"
+        },
+        {
+            id: 2,
+            name: "Instagram",
+            icon: "fa-brands fa-instagram",
+            link: "https://www.instagram.com/",
+            className: "instagram-icon"
+        },
+        {
+            id: 3,
+            name: "LinkedIn",
+            icon: "fa-brands fa-linkedin-in",
+            link: "https://www.linkedin.com/",
+            className: "linkedin-icon"
+        },
+        {
+            id: 4,
+            name: "YouTube",
+            icon: "fa-brands fa-youtube",
+            link: "https://www.youtube.com/",
+            className: "youtube-icon"
+        }
+    ];
+
     useEffect(() => {
 
         const handleScroll = () => {
@@ -63,7 +94,36 @@ const FixedIcons = () => {
 
     return (
         <>
-            {/* ================= FIXED CONTACT ICONS ================= */}
+            {/* ============ LEFT SIDE SOCIAL MEDIA ============ */}
+
+            <div className="fixed-social-left">
+
+                {socialLinks.map((item) => (
+
+                    <a
+                        key={item.id}
+                        href={item.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`social-left-item ${item.className}`}
+                        aria-label={item.name}
+                    >
+
+                        <span className="social-left-symbol">
+                            <i className={item.icon}></i>
+                        </span>
+
+                        <span className="social-left-label">
+                            {item.name}
+                        </span>
+
+                    </a>
+
+                ))}
+
+            </div>
+
+            {/* ============ RIGHT SIDE CONTACT ICONS ============ */}
 
             <div className="fixed-icons d-flex flex-column align-items-end gap-3">
 
@@ -107,7 +167,7 @@ const FixedIcons = () => {
 
             </div>
 
-            {/* ================= BACK TO TOP ================= */}
+            {/* ============ BACK TO TOP ============ */}
 
             <button
                 type="button"
@@ -122,9 +182,7 @@ const FixedIcons = () => {
             >
 
                 <span className="back-top-inner">
-
                     <i className="fa-solid fa-arrow-up"></i>
-
                 </span>
 
             </button>
